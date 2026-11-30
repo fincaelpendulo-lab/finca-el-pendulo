@@ -31,7 +31,7 @@ Consulta `requests` con `state == "open"`, del más viejo al más nuevo. Para ca
    su fecha es hoy o antes, sale con esta fusión.
 4. Actualiza el artículo: `status: "scheduled"` (o `"published"` si su fecha es hoy o antes y la página ya responde),
    `prUrl`, `mergedAt`, `socialApproved: true`.
-5. Actualiza el pedido: `state: "done"`, `reply: "Programado para el <fecha>. Instagram y Facebook salen ese día por la tarde."`, `doneAt`.
+5. Actualiza el pedido: `state: "done"`, `reply: "Programado para el <fecha>. Las historias de Instagram y Facebook salen ese día por la tarde."`, `doneAt`.
 
 **changes**
 1. Pon el artículo en `status: "revising"`.
@@ -49,34 +49,35 @@ Para registros con `status: "scheduled"` y `date` ≤ hoy (hora de Guadalajara):
 Si a las 18:00 todavía no responde, corre `gh workflow run publish-scheduled-posts.yml` (el cron de GitHub se atrasa
 horas) y dilo en el reporte.
 
-## 2b. Comparte en Instagram y Facebook (solo la ronda de las 18:00)
+## 2b. Comparte en historias de Instagram y Facebook (solo la ronda de las 18:00)
 
-Carlos (2026-11-24): cada artículo publicado va a Instagram y a Facebook con la portada 4:5 y el texto que él aprobó en
-el tablero. Para cada registro con `status: "published"`, `socialApproved: true` y sin `instagramAt` o sin `facebookAt`:
+Carlos (2026-11-30): las imágenes del blog **nunca van al feed**, solo a **historias**, en Instagram y en Facebook.
+Por ahora las dos son historias directas (sin etiqueta de enlace). Para cada registro con `status: "published"`, `socialApproved: true` y sin
+`instagramAt` o sin `facebookAt`:
 
 1. Corre exactamente `node scripts/blog/social-post.mjs <slug>` como comando propio: sin `cd`, sin `&&`, sin pipes,
    sin ruta absoluta (es la forma que Carlos permitió en `.claude/settings.local.json`). Solo lee la página pública y
-   `origin/main`. Sale con 1 si la página o la portada no están en línea; entonces sáltalo en esta ronda.
-2. Usa los textos `instagram` y `facebook` que imprime (son los aprobados, tal cual; no los reescribas). Si falta uno,
-   no publiques en esa red y dilo en el reporte.
-3. Hora: hoy a las 19:30 de Guadalajara (01:30 UTC del día siguiente). Antes, revisa `marketing/publicacion-ghl.json`:
-   si el equipo de redes ya tiene un post de feed en esa red a menos de 3 horas, usa mañana a las 13:00 (19:00 UTC).
-4. Carga `mcp__ghl-finca__social-media-posting_create-post` con ToolSearch y llámalo una vez por red:
-   - Instagram: `body_accountIds`: `["6966db74b14dd44b4f642e4c_Lkub474FFDoFMTUzhNv6_17841407999426561"]` (@fincaelpendulooficial)
-   - Facebook: `body_accountIds`: `["6966db56dc16902491c0797b_Lkub474FFDoFMTUzhNv6_304562243339728_page"]` (página
-     "FINCA El Péndulo", conectada el 2026-11-24; si GHL la rechaza, búscala con `social-media-posting_get-account`).
-   - `body_userId`: `fM6mwsk0GnRVkkDD3Ljr`, `body_type`: `post`, `body_status`: `scheduled`, `body_scheduleDate`: la
-     hora del punto 3 en ISO UTC.
-   - `body_summary`: el texto de esa red; `body_media`: `[{"url": "<imageUrl>", "type": "image/jpeg"}]`.
-5. El resultado no trae id. Búscalo con `social-media-posting_get-posts` (rango de hoy y mañana, tipo todos): el de esa
-   red cuyo texto es el tuyo. Actualiza el registro: `instagramAt`/`facebookAt` (su `scheduleDate`),
-   `instagramPostId`/`facebookPostId` (`_id`). En una ronda posterior, cuando su `status` sea `published`, guarda
-   `instagramUrl`/`facebookUrl` (`previewLink`).
-6. Anota cada uno en `marketing/publicacion-ghl.json` (`pieza: "BLOG-<slug>"`, `red`, `fecha_utc`, `estado`, `ghl_id`,
-   `enlace`, `texto`) para que el equipo de redes lo vea en su calendario.
-- Nunca llames `edit-post` sobre un borrador (en MexiSol, poner un borrador en `deleted` lo publicó). Nunca hagas posts
-  de prueba; si algo sale mal, Carlos lo borra en la red. Si GHL falla, no reintentes en la misma ronda; di por qué. Si
-  dice que la conexión expiró, pídele a Carlos que reconecte la cuenta en el Social Planner.
+   `origin/main`. Sale con 1 si la página o la portada no están en línea; entonces sáltalo en esta ronda. Usa su
+   `imageUrl` (la portada 4:5) y el enlace del artículo.
+2. Hora: hoy a las 19:30 de Guadalajara (01:30 UTC del día siguiente).
+3. **Facebook (historia directa):** carga `mcp__ghl-finca__social-media-posting_create-post` con ToolSearch y llámalo con
+   `body_accountIds`: `["6966db56dc16902491c0797b_Lkub474FFDoFMTUzhNv6_304562243339728_page"]`, `body_userId`:
+   `fM6mwsk0GnRVkkDD3Ljr`, `body_type`: `story`, `body_status`: `scheduled`, `body_scheduleDate`: la hora del punto 2
+   en ISO UTC, `body_media`: `[{"url": "<imageUrl>", "type": "image/jpeg"}]`, sin `body_summary` (las historias no
+   llevan texto).
+4. **Instagram (historia directa):** la misma llamada con `body_accountIds`:
+   `["6966db74b14dd44b4f642e4c_Lkub474FFDoFMTUzhNv6_17841407999426561"]` (@fincaelpendulooficial), `body_type`:
+   `story`, sin `body_summary`. (Lo ideal sería historia por notificación para que Carlos agregue la etiqueta de enlace,
+   `instagramPostDetails.publishViaPushNotification`, pero la herramienta MCP de GHL manda ese campo como texto y GHL lo
+   ignora, probado el 2026-11-30. Carlos eligió historias directas mientras tanto.)
+5. El resultado no trae id. Búscalo con `social-media-posting_get-posts` (rango de hoy y mañana, tipo todos, tipo de
+   post `story`). Actualiza el registro: `instagramAt`/`facebookAt` (su `scheduleDate`) e `instagramPostId`/`facebookPostId` (`_id`).
+6. Anota cada uno en `marketing/publicacion-ghl.json` (`pieza: "BLOG-<slug>"`, `red`, `tipo: "story"`, `fecha_utc`,
+   `estado`, `ghl_id`, `enlace`) para que el equipo de redes lo vea en su calendario.
+- Nunca `body_type: "post"` para el blog. Nunca llames `edit-post` sobre un borrador (en MexiSol, poner un borrador en
+  `deleted` lo publicó). Nunca hagas posts de prueba; si algo sale mal, Carlos lo borra en la red. Si GHL falla, no
+  reintentes en la misma ronda; di por qué. Si dice que la conexión expiró, pídele a Carlos que reconecte la cuenta en
+  el Social Planner.
 
 ## 3. Escribe por adelantado (solo la ronda de las 07:00)
 
