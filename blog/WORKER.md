@@ -31,7 +31,7 @@ Consulta `requests` con `state == "open"`, del más viejo al más nuevo. Para ca
    su fecha es hoy o antes, sale con esta fusión.
 4. Actualiza el artículo: `status: "scheduled"` (o `"published"` si su fecha es hoy o antes y la página ya responde),
    `prUrl`, `mergedAt`, `socialApproved: true`.
-5. Actualiza el pedido: `state: "done"`, `reply: "Programado para el <fecha>. La historia de Facebook sale ese día por la tarde."`, `doneAt`.
+5. Actualiza el pedido: `state: "done"`, `reply: "Programado para el <fecha>. Las historias de Instagram y Facebook salen ese día por la tarde."`, `doneAt`.
 
 **changes**
 1. Pon el artículo en `status: "revising"`.
@@ -51,9 +51,8 @@ horas) y dilo en el reporte.
 
 ## 2b. Comparte en historias de Instagram y Facebook (solo la ronda de las 18:00)
 
-Carlos (2026-11-30): las imágenes del blog **nunca van al feed**, solo a **historias**. En Instagram la historia se
-publica por **notificación** (GHL manda un aviso al celular de Carlos y él la sube desde la app, para poder agregar la
-etiqueta de enlace al artículo). Para cada registro con `status: "published"`, `socialApproved: true` y sin
+Carlos (2026-11-30): las imágenes del blog **nunca van al feed**, solo a **historias**, en Instagram y en Facebook.
+Por ahora las dos son historias directas (sin etiqueta de enlace). Para cada registro con `status: "published"`, `socialApproved: true` y sin
 `instagramAt` o sin `facebookAt`:
 
 1. Corre exactamente `node scripts/blog/social-post.mjs <slug>` como comando propio: sin `cd`, sin `&&`, sin pipes,
@@ -66,14 +65,13 @@ etiqueta de enlace al artículo). Para cada registro con `status: "published"`, 
    `fM6mwsk0GnRVkkDD3Ljr`, `body_type`: `story`, `body_status`: `scheduled`, `body_scheduleDate`: la hora del punto 2
    en ISO UTC, `body_media`: `[{"url": "<imageUrl>", "type": "image/jpeg"}]`, sin `body_summary` (las historias no
    llevan texto).
-4. **Instagram (historia por notificación):** necesita `instagramPostDetails: {"type": "story",
-   "publishViaPushNotification": true, "publisherNote": "Agrega la etiqueta de enlace: <enlace del artículo>"}`. La
-   herramienta MCP de GHL manda ese campo como texto y GHL lo ignora (probado el 2026-11-30), así que **todavía no se
-   puede desde aquí**. No publiques en Instagram de otra forma (ni feed ni historia directa). En el reporte dile a Carlos
-   qué artículo tiene pendiente su historia de Instagram, con la portada y el enlace, hasta que haya una forma de
-   activarlo.
+4. **Instagram (historia directa):** la misma llamada con `body_accountIds`:
+   `["6966db74b14dd44b4f642e4c_Lkub474FFDoFMTUzhNv6_17841407999426561"]` (@fincaelpendulooficial), `body_type`:
+   `story`, sin `body_summary`. (Lo ideal sería historia por notificación para que Carlos agregue la etiqueta de enlace,
+   `instagramPostDetails.publishViaPushNotification`, pero la herramienta MCP de GHL manda ese campo como texto y GHL lo
+   ignora, probado el 2026-11-30. Carlos eligió historias directas mientras tanto.)
 5. El resultado no trae id. Búscalo con `social-media-posting_get-posts` (rango de hoy y mañana, tipo todos, tipo de
-   post `story`). Actualiza el registro: `facebookAt` (su `scheduleDate`) y `facebookPostId` (`_id`).
+   post `story`). Actualiza el registro: `instagramAt`/`facebookAt` (su `scheduleDate`) e `instagramPostId`/`facebookPostId` (`_id`).
 6. Anota cada uno en `marketing/publicacion-ghl.json` (`pieza: "BLOG-<slug>"`, `red`, `tipo: "story"`, `fecha_utc`,
    `estado`, `ghl_id`, `enlace`) para que el equipo de redes lo vea en su calendario.
 - Nunca `body_type: "post"` para el blog. Nunca llames `edit-post` sobre un borrador (en MexiSol, poner un borrador en
