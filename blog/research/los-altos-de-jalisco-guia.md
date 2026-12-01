@@ -77,6 +77,48 @@ extrajo su texto para leer las cifras exactas.
 10. **Reseñas de Finca El Péndulo en Google** (`src/data/resenas-google.json`). Tipo: testimonio publicado, sin nombres.
     "Sin duda una excelente opción en los Altos de Jalisco para desconectarse y valorar lo más importante de la vida."
 
+### Fuentes agregadas por el pedido de Carlos (Tepabril), leídas con WebFetch el 2026-11-30
+
+11. **Tepabril 2024: cuántos días va a durar**. Redacción Telediario, 12 abr 2024.
+    https://www.telediario.mx/comunidad/tepabril-2024-cuantos-dias-va-a-durar. Tipo: medio. Tepabril es "un juego de
+    palabras entre el nombre del municipio y en el mes que se festeja"; "se celebra desde 1971"; "La Feria Grande de los
+    Altos". 2024: del 14 de abril (desfile de la Alameda a la Plaza de la Esperanza) al 5 de mayo. Desfiles, eventos
+    culturales, musicales y deportivos, ferias gastronómicas y artesanales, palenque, expo ganadera y celebraciones
+    religiosas del Señor de la Misericordia.
+
+12. **Feria de Tepabril 2026: cuándo inicia**. Cuauhtémoc Pacheco, Telediario, 14 abr 2026.
+    https://www.telediario.mx/espectaculos/feria-de-tepabril-2026-cuando-inicia. Tipo: medio. Arranque oficial el
+    jueves 16 de abril de 2026 a las 9 pm en el Estadio Tepa Gómez; Parque Bicentenario del 19 de abril al 4 de mayo,
+    un espectáculo cada noche desde las 8 pm; palenque del 17 de abril al 3 de mayo; programa cultural (danza, teatro,
+    música) en la Casa de la Cultura del 19 al 28 de abril; festival infantil el 23 de abril.
+
+13. **Inauguran las Fiestas de Abril en Tepatitlán**. Gustavo González, Milenio, 20 abr 2014.
+    https://www.milenio.com/estados/inauguran-las-fiestas-de-abril-en-tepatitlan. Tipo: medio. Inauguración con la Expo
+    Ganadera y el desfile Tepabril; núcleo de feria con juegos mecánicos, restaurantes, palenque y bailes; en el centro,
+    gratis: teatro, recitales en la Casa de la Cultura y castillos en la plaza por la noche. El 27 y el 29 de abril el
+    Señor de la Misericordia recorre calles y templos; peregrinos llegan a pie desde Guadalajara.
+
+14. **Feria Tepabril 2023. Más de mil 500 mdp de derrama económica**. Karla Victoria Rodríguez, Milenio, 13 jun 2023.
+    https://www.milenio.com/politica/comunidad/feria-tepabril-2023-mil-500-mdp-derrama-economica. Tipo: medio (con
+    datos del IIEG). Feria del 16 de abril al 7 de mayo de 2023; derrama de 1,573.4 millones de pesos; 87.5 % de los
+    asistentes de Tepatitlán, 8.7 % visitantes nacionales, 3.9 % internacionales. (No uso la cifra de asistentes: la
+    frase está cortada en la nota.)
+
+15. **Señor de la Misericordia en Tepatitlán: historia, milagros y feria anual**. José Manuel Correa Roque, TV Azteca
+    Jalisco, 30 jul 2026. https://www.aztecajalisco.com/arte-y-cultura/santo-patrono-tepatitlan-senor-misericordia.
+    Tipo: medio. Tradición oral: Pedro Medina, 1839, el encino en la barranca de Las Varas. Santuario 1842 a 1852.
+    "El 29 de abril de 1852, la escultura fue sacada en procesión"; "El 30 de abril de 1852 se consagró oficialmente el
+    santuario"; "la fiesta religiosa de abril y la fiesta cívica de septiembre se unificaron en 1971".
+
+16. **¿Cómo surgieron las Fiestas de Abril de Tepatitlán y qué las hace tan populares?** José Manuel Correa Roque, TV
+    Azteca Jalisco, 7 ago 2026.
+    https://www.aztecajalisco.com/turismo/como-surgieron-las-fiestas-abril-tepatitlan-y-que-las-hace-populares/.
+    Tipo: medio. Origen en el culto al Señor de la Misericordia; peregrinaciones y misas; juegos mecánicos,
+    gastronomía, charrería y jaripeo, conciertos, exposiciones ganaderas; "Es un símbolo de orgullo alteño."
+
+No encontré una página oficial de la Secretaría de Turismo de Jalisco ni del municipio con el programa de Tepabril; el
+repositorio de CUAltos (UdeG) sobre peregrinos no abrió (certificado vencido), así que no se usa.
+
 ## Afirmaciones del artículo y su fuente
 
 | Afirmación | Fuente |
@@ -99,6 +141,14 @@ extrajo su texto para leer las cifras exactas.
 | Clima: media 17.8 °C, mínimas 5.4 °C, máximas 30.2 °C, 868 mm | 5 |
 | Lluvia por mes; noviembre a abril secos (51.6 mm, 6 %); julio el más lluvioso; 18 días de helada; 280 días soleados | 6 |
 | Cita de reseña de la Finca | 10 |
+| Tepabril: "Tepa" + abril, desde 1971, "la Feria Grande de los Altos"; mediados de abril a principios de mayo | 11, 12, 14 |
+| Procesión del 29 abr 1852, santuario consagrado el 30; unión de fiestas religiosa y cívica en 1971 | 15 |
+| 27 y 29 de abril, la imagen recorre calles y templos; peregrinos a pie desde Guadalajara | 13 |
+| Desfile, expo ganadera, núcleo de feria (juegos, comida, bailes, palenque), teatro, Casa de la Cultura, castillos | 13, 11 |
+| Charrería y jaripeo | 16 |
+| 2026: abrió el 16 de abril; Parque Bicentenario del 19 de abril al 4 de mayo | 12 |
+| 2023: 87.5 % de asistentes de Tepatitlán, 3.9 % del extranjero (IIEG) | 14 |
+| Finca en Tepabril: seis hectáreas a las afueras; habitaciones, cabañas y Hormiguero, reserva en línea; Day Pass con alberca y jacuzzi, 10 am a 7 pm; marzo y abril los meses más secos | house-facts, `Hospedaje.astro`, `visitas.json`, 6 |
 
 Datos de la Finca (de `blog/house-facts.md` y el sitio): seis hectáreas en Tepatitlán, a poco más de una hora de
 Guadalajara y de su aeropuerto (`Retiros.astro`); transporte redondo desde el aeropuerto o la ciudad con costo extra

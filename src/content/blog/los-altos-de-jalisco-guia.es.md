@@ -11,7 +11,7 @@ keyword: "Los Altos de Jalisco qué hacer"
 profile: "Sarah, viajera internacional de bienestar"
 ---
 
-¿Los Altos de Jalisco, qué hacer en tu primera visita? Empieza por el paisaje: tierra roja, campos de agave azul y cielo abierto, a poco más de una hora de Guadalajara. Luego, un día en Tepatitlán para el mercado y sus templos, una mesa de carnitas o birria alteña y, si tienes tiempo, la ruta del tequila de la región. La mejor temporada para ir es de noviembre a abril, cuando casi no llueve.
+¿Los Altos de Jalisco, qué hacer en tu primera visita? Empieza por el paisaje: tierra roja, campos de agave azul y cielo abierto, a poco más de una hora de Guadalajara. Luego, un día en Tepatitlán para el mercado y sus templos, una mesa de carnitas o birria alteña y, si tienes tiempo, la ruta del tequila de la región. La mejor temporada para ir es de noviembre a abril, cuando casi no llueve. En abril, además, llega Tepabril, la feria grande de Tepatitlán.
 
 Escribimos desde dentro: la Finca está en Tepatitlán, en medio de este paisaje. Esta guía es para quien llega a un retiro en una región de la que nunca había oído hablar.
 
@@ -47,6 +47,24 @@ Suma la Parroquia de San Francisco de Asís, neoclásica, y su plaza tranquila. 
 - **Arandas**, en la misma ruta del tequila. En 2005 ya tenía 16 destiladoras, según México Desconocido.
 - **La ruta cristera.** La Guerra Cristera (1926 a 1929) tuvo su mayor intensidad aquí, como explica [México Desconocido](https://www.mexicodesconocido.com.mx/altos-de-jalisco-memoria-de-la-cristiada.html). En Encarnación de Díaz está el Museo Nacional Cristero.
 - **San Miguel el Alto**, con sus edificios de cantera rosa.
+
+## Tepabril: las fiestas de abril en Tepatitlán
+
+Tepabril es la feria de Tepatitlán. El nombre junta "Tepa" y "abril", se celebra desde 1971 y la llaman "la Feria Grande de los Altos", según [Telediario](https://www.telediario.mx/comunidad/tepabril-2024-cuantos-dias-va-a-durar). Suele durar unas tres semanas, de mediados de abril a principios de mayo.
+
+Su raíz es religiosa. La fiesta honra al Señor de la Misericordia, patrono de la ciudad. [TV Azteca Jalisco](https://www.aztecajalisco.com/arte-y-cultura/santo-patrono-tepatitlan-senor-misericordia) cuenta que la imagen salió en procesión el 29 de abril de 1852, que el santuario se consagró al día siguiente y que en 1971 la fiesta religiosa de abril y la cívica de septiembre se unieron en una sola feria.
+
+### Qué pasa durante la feria
+
+- **La parte religiosa.** El 27 y el 29 de abril la imagen recorre calles y templos, y llegan peregrinos a pie desde Guadalajara, según [Milenio](https://www.milenio.com/estados/inauguran-las-fiestas-de-abril-en-tepatitlan).
+- **El desfile y la expo ganadera**, que abren las fiestas.
+- **El núcleo de feria**, con juegos mecánicos, comida, bailes y palenque.
+- **El centro, gratis:** teatro, recitales en la Casa de la Cultura y castillos de fuegos artificiales en la plaza por la noche.
+- **Charrería y jaripeo**, que [TV Azteca Jalisco](https://www.aztecajalisco.com/turismo/como-surgieron-las-fiestas-abril-tepatitlan-y-que-las-hace-populares/) cuenta entre lo que más atrae.
+
+En 2026 la feria abrió el 16 de abril, con un espectáculo cada noche en el Parque Bicentenario del 19 de abril al 4 de mayo, según [Telediario](https://www.telediario.mx/espectaculos/feria-de-tepabril-2026-cuando-inicia). Las fechas cambian cada año: revisa el programa oficial.
+
+Es, sobre todo, una fiesta de casa. En 2023 el 87.5 % de los asistentes eran de Tepatitlán, según datos del IIEG que publicó [Milenio](https://www.milenio.com/politica/comunidad/feria-tepabril-2023-mil-500-mdp-derrama-economica). Venir en abril es ver a Los Altos de fiesta.
 
 ## Comida alteña: qué probar
 
@@ -90,6 +108,13 @@ La Finca tiene seis hectáreas a las afueras de Tepatitlán. Si vienes a un reti
 
 En los ratos libres, la región empieza en la puerta. Puedes caminar alrededor del Lago Ávalon, montar a caballo entre agaves o subir al Cerro de la Campana. Si quieres saber cómo nació este lugar, te lo contamos en [Sobre la Finca](/sobre-la-finca).
 
+### Por qué quedarte en la Finca durante Tepabril
+
+- **Tienes la feria cerca y el descanso aparte.** Bajas a Tepatitlán para la procesión, el desfile o un concierto, y regresas a seis hectáreas de campo a las afueras de la ciudad.
+- **Hay lugar para tu grupo.** Hay habitaciones, cabañas y el Hormiguero para grupos, y el [hospedaje](/hospedaje) se reserva en línea.
+- **Abril es temporada seca.** Marzo y abril son los meses con menos lluvia del año.
+- **Los días tranquilos también cuentan.** Entre una noche de feria y otra, puedes pasar el día en la alberca y el jacuzzi con el [Day Pass](/day-pass), de 10 de la mañana a 7 de la tarde.
+
 Una reseña en Google lo resume así: "Sin duda una excelente opción en los Altos de Jalisco para desconectarse y valorar lo más importante de la vida." Si buscas más ideas para descansar cerca de la ciudad, lee [lugares para desconectarse cerca de Guadalajara](/blog/lugares-para-desconectarse-cerca-de-guadalajara).
 
 ## Preguntas frecuentes
@@ -100,8 +125,8 @@ Al oriente y noreste de Guadalajara, en una meseta de entre 1,800 y 2,400 metros
 **¿Cuál es la mejor época para visitar Los Altos?**
 De noviembre a abril, la temporada seca. Las noches de invierno son frías, así que lleva abrigo. De junio a septiembre se concentran las lluvias y el campo se pone verde.
 
-**¿Qué hay que comer en Tepatitlán?**
-Carnitas estilo alteño, birria alteña, tacos de carnaza y chicharrón prensado. En el Mercado Centenario, prueba el chocomil.
+**¿Cuándo es Tepabril?**
+Suele ir de mediados de abril a principios de mayo; en 2026 abrió el 16 de abril y siguió hasta el 4 de mayo. La imagen del Señor de la Misericordia recorre la ciudad el 27 y el 29 de abril. Las fechas cambian cada año, así que revisa el programa oficial.
 
 **¿Hay transporte del aeropuerto de Guadalajara a la Finca?**
 Sí. Tenemos transporte redondo desde el aeropuerto o cualquier punto de la ciudad, con costo extra. Pídelo al reservar o al cotizar tu retiro.
@@ -122,4 +147,10 @@ Si organizas un retiro y quieres traer a tu grupo a Los Altos, [cotiza tu retiro
 - Drillinger, M. (2025). [Jalisco's Los Altos Tequila Route opens new path for rural tourism ahead of 2026 World Cup](https://mexiconewsdaily.com/culture/jaliscos-los-altos-tequila-route-opens-new-path-for-rural-tourism-ahead-of-2026-world-cup/). Mexico News Daily.
 - El Informador (2026). [Tepatitlán: El municipio de Jalisco donde descansar es la ley y comer delicioso es la regla](https://www.informador.mx/jalisco/tepatitlan-el-municipio-de-jalisco-donde-descansar-es-la-ley-y-comer-delicioso-es-la-regla-20260419-0001.html). El Informador.
 - López, O. (2026). [No solo Guadalajara: Los municipios de Jalisco con los sabores más auténticos](https://www.informador.mx/jalisco/no-solo-guadalajara-los-municipios-de-jalisco-con-los-sabores-mas-autenticos-20260814-0112.html). El Informador.
+- Redacción Telediario (2024). [Tepabril 2024: cuántos días va a durar](https://www.telediario.mx/comunidad/tepabril-2024-cuantos-dias-va-a-durar). Telediario.
+- Pacheco, C. (2026). [Feria de Tepabril 2026: cuándo inicia](https://www.telediario.mx/espectaculos/feria-de-tepabril-2026-cuando-inicia). Telediario.
+- González, G. (2014). [Inauguran las Fiestas de Abril en Tepatitlán](https://www.milenio.com/estados/inauguran-las-fiestas-de-abril-en-tepatitlan). Milenio.
+- Rodríguez, K. V. (2023). [Feria Tepabril 2023: más de mil 500 mdp de derrama económica](https://www.milenio.com/politica/comunidad/feria-tepabril-2023-mil-500-mdp-derrama-economica). Milenio.
+- Correa Roque, J. M. (2026). [Señor de la Misericordia en Tepatitlán: historia, milagros y feria anual](https://www.aztecajalisco.com/arte-y-cultura/santo-patrono-tepatitlan-senor-misericordia). TV Azteca Jalisco.
+- Correa Roque, J. M. (2026). [¿Cómo surgieron las Fiestas de Abril de Tepatitlán y qué las hace tan populares?](https://www.aztecajalisco.com/turismo/como-surgieron-las-fiestas-abril-tepatitlan-y-que-las-hace-populares/). TV Azteca Jalisco.
 - Reseñas de Finca El Péndulo (2026). [Opiniones de huéspedes en Google Maps](https://www.google.com/maps/search/?api=1&query=Finca%20El%20P%C3%A9ndulo%20Tepatitl%C3%A1n&query_place_id=ChIJl-SHxpfZKIQR9TSdabRfndk). Google.

@@ -11,7 +11,7 @@ keyword: "Los Altos de Jalisco travel guide"
 profile: "Sarah, international wellbeing traveler"
 ---
 
-This Los Altos de Jalisco travel guide is for anyone whose retreat is near Guadalajara, in a region they had never heard of. The short version: Los Altos is a high plateau of red earth, blue agave and open sky, just over an hour east of the city. Spend a day in Tepatitlán for the market and its churches, eat carnitas and spiced highland birria, and come between November and April, when it barely rains.
+This Los Altos de Jalisco travel guide is for anyone whose retreat is near Guadalajara, in a region they had never heard of. The short version: Los Altos is a high plateau of red earth, blue agave and open sky, just over an hour east of the city. Spend a day in Tepatitlán for the market and its churches, eat carnitas and spiced highland birria, and come between November and April, when it barely rains. If you can choose, April adds one more reason: Tepabril, Tepatitlán's big town fair.
 
 We write from the inside. The Finca sits outside Tepatitlán, right in this landscape.
 
@@ -47,6 +47,24 @@ Add the neoclassical Parish of San Francisco de Asís and its quiet plaza. Méxi
 - **Arandas**, on the same tequila route. Back in 2005 it already had 16 distilleries, according to México Desconocido.
 - **The Cristero trail.** The Cristero War (1926 to 1929) reached its greatest intensity in Los Altos, as [México Desconocido](https://www.mexicodesconocido.com.mx/altos-de-jalisco-memoria-de-la-cristiada.html) explains. The National Cristero Museum is in Encarnación de Díaz.
 - **San Miguel el Alto**, built in pink stone.
+
+## Tepabril: Tepatitlán's April fair
+
+Tepabril is Tepatitlán's annual fair. The name blends "Tepa" and *abril* (April). It has been held since 1971 and is known as "the Big Fair of Los Altos", according to Mexican outlet [Telediario](https://www.telediario.mx/comunidad/tepabril-2024-cuantos-dias-va-a-durar). It usually runs about three weeks, from mid-April into early May.
+
+Its roots are religious. The fair honors the Señor de la Misericordia (Lord of Mercy), the town's patron. [TV Azteca Jalisco](https://www.aztecajalisco.com/arte-y-cultura/santo-patrono-tepatitlan-senor-misericordia) reports that the image was first carried in procession on April 29, 1852, that the sanctuary was consecrated the next day, and that in 1971 the April religious feast and the September civic celebration merged into a single fair.
+
+### What happens during the fair
+
+- **The religious side.** On April 27 and 29 the image is carried through the streets and churches, and pilgrims arrive on foot from Guadalajara, as [Milenio](https://www.milenio.com/estados/inauguran-las-fiestas-de-abril-en-tepatitlan) reported.
+- **The parade and the livestock show**, which open the festivities.
+- **The fairgrounds**, with rides, food stalls, dances and a palenque arena for concerts.
+- **Free events downtown:** theater, recitals at the Casa de la Cultura and *castillos*, towers of fireworks lit in the main square at night.
+- **Charrería and jaripeo**, Mexican rodeo, which [TV Azteca Jalisco](https://www.aztecajalisco.com/turismo/como-surgieron-las-fiestas-abril-tepatitlan-y-que-las-hace-populares/) lists among the biggest draws.
+
+In 2026 the fair opened on April 16, with a show every night at Parque Bicentenario from April 19 to May 4, according to [Telediario](https://www.telediario.mx/espectaculos/feria-de-tepabril-2026-cuando-inicia). Dates change every year, so check the official program.
+
+Above all, it is a hometown party. In 2023, 87.5 % of visitors were Tepatitlán residents and only 3.9 % came from abroad, [Milenio](https://www.milenio.com/politica/comunidad/feria-tepabril-2023-mil-500-mdp-derrama-economica) reported, citing Jalisco's statistics institute. Come in April and you see the highlands celebrating themselves.
 
 ## Highland food: what to order
 
@@ -90,6 +108,13 @@ The Finca covers six hectares on the edge of Tepatitlán. On a retreat, your fac
 
 In your free time, the region starts at the door. Walk around Lake Ávalon, ride a horse among the agave or climb Cerro de la Campana. To learn how this place began, read [About the Finca](/en/about).
 
+### Why stay at the Finca during Tepabril
+
+- **The fair is close, and so is your rest.** Head into Tepatitlán for the procession, the parade or a concert, then come back to six hectares of countryside on the edge of town.
+- **There is room for your group.** Choose from rooms, cabins and the Hormiguero for groups, and book your [stay](/en/stay) online.
+- **April is dry season.** March and April are the driest months of the year, good for walking and being outdoors.
+- **Quiet days count too.** Between fair nights, spend a day by the pool and jacuzzi with a [Day Pass](/en/day-pass), from 10 am to 7 pm.
+
 One Google review sums it up: "Without a doubt an excellent choice in Los Altos de Jalisco to disconnect and value what matters most in life." For more ideas on resting near the city, see [weekend getaways near Guadalajara](/en/blog/places-to-unplug-near-guadalajara).
 
 ## Frequently asked questions
@@ -100,8 +125,8 @@ East and northeast of Guadalajara, on a plateau between 1,800 and 2,400 meters h
 **What is the best time of year to visit Los Altos?**
 November to April, the dry season. Winter nights are cold, so bring a warm layer. From June to September the rains arrive and the fields turn green.
 
-**What should I eat in Tepatitlán?**
-Highland-style carnitas, birria alteña, tacos de carnaza and chicharrón prensado. At Mercado Centenario, try a chocomil.
+**When is Tepabril?**
+It usually runs from mid-April into early May; in 2026 it opened on April 16 and ran through May 4. The image of the Señor de la Misericordia is carried through town on April 27 and 29. Dates change every year, so check the official program.
 
 **Is there transport from Guadalajara airport to the Finca?**
 Yes. We offer round-trip transport from the airport or anywhere in the city, at an extra cost. Ask for it when you book or when your organizer requests a quote.
@@ -122,4 +147,10 @@ If you lead retreats and want to bring your group to the highlands, [see the ret
 - México Desconocido (n.d.). [Altos de Jalisco: memoria de la cristiada](https://www.mexicodesconocido.com.mx/altos-de-jalisco-memoria-de-la-cristiada.html). México Desconocido.
 - El Informador (2026). [Tepatitlán: El municipio de Jalisco donde descansar es la ley y comer delicioso es la regla](https://www.informador.mx/jalisco/tepatitlan-el-municipio-de-jalisco-donde-descansar-es-la-ley-y-comer-delicioso-es-la-regla-20260419-0001.html). El Informador.
 - López, O. (2026). [No solo Guadalajara: Los municipios de Jalisco con los sabores más auténticos](https://www.informador.mx/jalisco/no-solo-guadalajara-los-municipios-de-jalisco-con-los-sabores-mas-autenticos-20260814-0112.html). El Informador.
+- Telediario newsroom (2024). [Tepabril 2024: cuántos días va a durar](https://www.telediario.mx/comunidad/tepabril-2024-cuantos-dias-va-a-durar). Telediario.
+- Pacheco, C. (2026). [Feria de Tepabril 2026: cuándo inicia](https://www.telediario.mx/espectaculos/feria-de-tepabril-2026-cuando-inicia). Telediario.
+- González, G. (2014). [Inauguran las Fiestas de Abril en Tepatitlán](https://www.milenio.com/estados/inauguran-las-fiestas-de-abril-en-tepatitlan). Milenio.
+- Rodríguez, K. V. (2023). [Feria Tepabril 2023: más de mil 500 mdp de derrama económica](https://www.milenio.com/politica/comunidad/feria-tepabril-2023-mil-500-mdp-derrama-economica). Milenio.
+- Correa Roque, J. M. (2026). [Señor de la Misericordia en Tepatitlán: historia, milagros y feria anual](https://www.aztecajalisco.com/arte-y-cultura/santo-patrono-tepatitlan-senor-misericordia). TV Azteca Jalisco.
+- Correa Roque, J. M. (2026). [¿Cómo surgieron las Fiestas de Abril de Tepatitlán y qué las hace tan populares?](https://www.aztecajalisco.com/turismo/como-surgieron-las-fiestas-abril-tepatitlan-y-que-las-hace-populares/). TV Azteca Jalisco.
 - Finca El Péndulo guest reviews (2026). [Guest reviews on Google Maps](https://www.google.com/maps/search/?api=1&query=Finca%20El%20P%C3%A9ndulo%20Tepatitl%C3%A1n&query_place_id=ChIJl-SHxpfZKIQR9TSdabRfndk). Google.
