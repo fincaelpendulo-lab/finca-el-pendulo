@@ -368,8 +368,13 @@
       setStatus('sending', T('<p>Sending…</p>', '<p>Enviando…</p>'));
       post(endpoint, data).then(function (ok) {
         if (ok) {
-          track('generate_lead', { method: 'form', form: kind });
-          window.location.href = (body.getAttribute('data-base') || '') + (ES ? '/gracias' : '/en/thank-you') + '?f=' + encodeURIComponent(kind);
+          // Volunteer applications are not client leads: no generate_lead and no
+          // visit to /gracias, which Google Ads counts as a conversion.
+          if (kind === 'voluntariado') track('volunteer_application', { method: 'form' });
+          else {
+            track('generate_lead', { method: 'form', form: kind });
+            window.location.href = (body.getAttribute('data-base') || '') + (ES ? '/gracias' : '/en/thank-you') + '?f=' + encodeURIComponent(kind);
+          }
           form.reset();
           if (started) started.value = String(Date.now());
           setStatus('ok', kind === 'voluntariado'
