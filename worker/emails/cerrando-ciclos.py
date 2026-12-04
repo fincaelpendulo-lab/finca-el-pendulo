@@ -6,12 +6,12 @@ import json, os, sys, urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from build import ARENA, AGAVE_DEEP, INK, LINE, MUTED, SERIF, button, email, h2, hero, label, p, question, row
-from suprahumano import grid, money, photo
+from build import IMG, ARENA, AGAVE_DEEP, INK, LINE, MUTED, SERIF, button, email, h2, hero, label, p, question, row
+from suprahumano import grid, money
 
 OUT = os.path.join(HERE, 'cerrando-ciclos')
 LANG = 'es'
-VERSION = 1  # bump when photos change, so Gmail's image proxy and the CDN fetch them again
+VERSION = 2  # bump when photos change, so Gmail's image proxy and the CDN fetch them again
 HI = 'Hola, {{contact.first_name}}:'
 SIGN = 'Con cariño,<br>Finca El Péndulo'
 MSG = urllib.parse.quote('Hola, quiero reservar el retiro Cerrando Ciclos del 12 y 13 de diciembre en Finca El Péndulo')
@@ -22,6 +22,14 @@ wa = lambda n: f'https://wa.me/{n}?text={MSG}'
 OPTIONS = [('Cabaña compartida', '', 3100), ('Habitación privada doble', 'compartida entre 2', 3350),
            ('Habitación deluxe doble', 'compartida entre 2', 3600), ('Cabaña semiprivada', '', 3650),
            ('Habitación privada sencilla', 'para una persona', 3850), ('Habitación deluxe sencilla', 'para una persona', 4100)]
+
+def flyer(name, alt):
+    # One of Carlos's flyers, full width of the column.
+    return f'<img src="{IMG}{name}.jpg" width="504" alt="{alt}" style="width:100%;height:auto;">\n'
+
+# Stock photos under CC BY / BY-SA need credit; the CC0 ones do not.
+CREDITS = ('Fotos de apoyo: granos de cacao, Isai Symens (CC BY-SA 4.0); raíces, Aaron Escobar (CC BY 2.0); '
+           'temazcal, Kristof Zerbe (CC BY 3.0); caballo, vela y tambor, dominio público.')
 
 def price_list(items):
     cells = ''.join(
@@ -41,18 +49,20 @@ when = row(
 
 activities = row(
     label('Lo que vivirás') + h2('Seis experiencias para cerrar el año') +
-    grid([('cc-cacao', 'Ceremonia de cacao en la Finca', 'Ceremonia de cacao'),
-          ('cc-caballos', 'Persona junto a un caballo blanco en el jardín', 'Barras de Access con caballos'),
-          ('cc-tambores', 'Músico tocando un tambor', 'Círculo de tambores')], 160) +
+    grid([('cc-cacao', 'Manos con granos de cacao', 'Ceremonia de cacao'),
+          ('cc-caballos', 'Hocico de un caballo blanco', 'Barras de Access con caballos'),
+          ('cc-tambores', 'Tambor de piel con su baqueta', 'Círculo de tambores')], 160) +
     '<div style="height:8px;line-height:8px;font-size:0;">&nbsp;</div>' +
-    grid([('cc-meditacion', 'Meditación en el Atrio del maestro', 'Meditación Renacer'),
-          ('cc-temazcal', 'Temazcal de la Finca', 'Temazcal'),
-          ('cc-constelaciones', 'Círculo de un grupo en el Osho Hut', 'Constelaciones familiares')], 160),
+    grid([('cc-meditacion', 'Vela encendida', 'Meditación Renacer'),
+          ('cc-temazcal', 'Piedras calentándose en el fuego para el temazcal', 'Temazcal'),
+          ('cc-constelaciones', 'Raíces de un árbol', 'Constelaciones familiares')], 160),
     ARENA, '40px 48px')
 
 prices = row(
     label('Detalles y precios') + h2('Elige tu opción') +
     p('Todas incluyen las actividades del retiro, hospedaje y alimentos. Precios por persona.', mb=16) +
+    flyer('cc-flyer-precios', 'Detalles y precios: ' + '; '.join(f'{n} {money(v)}' for n, _, v in OPTIONS) + '. Todos los costos son por persona.') +
+    '<div style="height:24px;line-height:24px;font-size:0;">&nbsp;</div>' +
     price_list(OPTIONS), '#ffffff', '40px 48px')
 
 book = row(
@@ -66,9 +76,11 @@ book = row(
 SUBJECT = 'Cerrando Ciclos: un retiro para despedir el año en la Finca'
 PREVIEW = '12 y 13 de diciembre: cacao, temazcal, tambores, caballos y constelaciones familiares. Cupo limitado.'
 BODY = (
-    hero('cc-hero', 'Círculo de mujeres junto al lago de la Finca', '', 'Retiro Cerrando Ciclos').replace(label(''), '') +
-    when + activities + photo('cc-hospedaje', 'Cabañas con techo de palapa de la Finca') + prices + book +
-    row(p(SIGN, size=16, mb=0), '#ffffff', '36px 48px 8px') + question(LANG))
+    row(flyer('cc-flyer-retiro', 'Retiro Cerrando Ciclos, 12 y 13 de diciembre en Finca El Péndulo: ceremonia de cacao, Barras de Access '
+                'con caballos, círculo de tambores, Meditación Renacer, temazcal y constelaciones familiares. Cupo limitado.'), '#ffffff', '8px 48px 0') +
+    when + activities + prices + book +
+    row(p(SIGN, size=16, mb=0), '#ffffff', '36px 48px 8px') + question(LANG) +
+    row(p(CREDITS, MUTED, 12, 0), '#ffffff', '0 48px 24px'))
 
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
