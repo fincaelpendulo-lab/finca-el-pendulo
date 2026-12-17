@@ -1,6 +1,6 @@
 # Newsletter "Hospédate de aquí a fin de año" (Dec 2026). Data from Carlos (2026-12-17): every night includes
 # breakfast and a horseback ride; yoga class or art workshop $250 per person; children 50 % off. Booking by WhatsApp.
-# New Year block: package 3 only (marketing/plan/ano-nuevo-2027.md, src/data/proximos.json); no ceremonies.
+# New Year block: package 3 plus the celebration without lodging ($700, as in suprahumano.py) (marketing/plan/ano-nuevo-2027.md, src/data/proximos.json); no ceremonies.
 # Images (headlines set on the photo) come from fin-de-ano-images.mjs.
 # Run: python3 worker/emails/fin-de-ano.py   → worker/emails/fin-de-ano/fin-de-ano.html + subjects.json
 import json, os, sys, urllib.parse
@@ -95,6 +95,11 @@ anonuevo = (
         p('Cena de año nuevo, celebración con fogata y el concierto “Mitos y mantras”, con hospedaje. Precio por persona según la habitación:', '#ffffff', 15, 22) +
         prices([('Hostal', '$1,650'), ('Aldea para 4', '$1,690'), ('Aldea para 3', '$1,820'),
                 ('Habitación privada (2 personas)', '$2,020'), ('Aldea para 2', '$2,080'), ('Habitación deluxe (2 personas)', '$2,320')]) +
+        f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 28px;"><tr><td style="padding:22px 24px;border:1px solid rgba(255,255,255,0.35);">'
+        f'<p style="margin:0 0 10px;font-size:12px;letter-spacing:0.28em;text-transform:uppercase;color:{SAND};">Solo el festejo, sin hospedaje</p>'
+        f'<p style="margin:0 0 8px;{SERIF}font-size:34px;line-height:1;color:#ffffff;">$700 <span style="font-family:Arial,sans-serif;font-size:13px;letter-spacing:0.1em;color:{SAND};">POR PERSONA</span></p>'
+        f'<p style="margin:0;font-size:15px;line-height:1.55;color:#ffffff;">Cena y celebración de Año Nuevo el 31 de diciembre, a partir de las 6:00 pm, sin quedarte a dormir.</p>'
+        '</td></tr></table>\n' +
         cta('Reserva Año Nuevo', NYE, '#ffffff', INK),
         NIGHT, '36px 48px 44px'))
 
@@ -104,7 +109,7 @@ cierre = row(
     '#ffffff', '44px 48px 8px')
 
 SUBJECT = 'Cierra el año en la Finca: desayuno y paseo a caballo incluidos'
-PREVIEW = 'Hospédate antes del 31 de diciembre. Niños con 50 % de descuento, y Año Nuevo desde $1,650 por persona.'
+PREVIEW = 'Hospédate antes del 31 de diciembre. Niños con 50 % de descuento, y Año Nuevo con hospedaje desde $1,650 o solo el festejo por $700.'
 BODY = (full('fa-hero', 'Cierra el año en el campo. Hasta el 31 de diciembre, desayuno y paseo a caballo incluidos en cada noche.') +
         intro + incluye + habitaciones + extras + anonuevo + cierre + question(LANG))
 
