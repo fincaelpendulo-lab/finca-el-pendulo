@@ -19,7 +19,10 @@ export const nav: (NavLink & { children?: NavLink[] })[] = [
     { path: '/day-pass', es: 'Day Pass', en: 'Day Pass' },
     { path: '/sesion-de-fotos', es: 'Sesión de fotos', en: 'Photo sessions' },
   ] },
-  { path: '/retiros', es: 'Retiros', en: 'Retreats' },
+  { path: '/retiros', es: 'Retiros', en: 'Retreats', children: [
+    { path: '/retiros', es: 'Retiros para grupos', en: 'Group retreats' },
+    { path: '/retiros-personalizados', es: 'Retiros personalizados', en: 'Personalized retreats' },
+  ] },
   { path: '/experiencias', es: 'Experiencias', en: 'Experiences' },
   { path: '/espacios', es: 'Espacios', en: 'Spaces' },
   { path: '/eventos', es: 'Eventos', en: 'Events' },
@@ -38,6 +41,7 @@ export const footerNav = [
   ] },
   { title: { es: 'Organiza', en: 'Host' }, links: [
     { path: '/retiros', es: 'Retiros', en: 'Retreats' },
+    { path: '/retiros-personalizados', es: 'Retiros personalizados', en: 'Personalized retreats' },
     { path: '/eventos', es: 'Eventos', en: 'Events' },
     { path: '/bodas', es: 'Bodas', en: 'Weddings' },
     { path: '/eventos#proximos', es: 'Próximos eventos', en: 'Upcoming events' },

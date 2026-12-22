@@ -446,5 +446,13 @@
   "vat-burro": {
     "es": "Un participante saluda a uno de los burros de la Finca",
     "en": "A participant greets one of the Finca donkeys"
+  },
+  "danza-listones": {
+    "es": "Grupo tejiendo listones de colores alrededor de un poste en el jardín",
+    "en": "A group weaving coloured ribbons around a pole in the garden"
+  },
+  "magdalena-guitarra": {
+    "es": "Magdalena Merino toca la guitarra",
+    "en": "Magdalena Merino playing the guitar"
   }
 }

@@ -8,6 +8,7 @@ export const enRoutes: Record<string, string> = {
   '/espacios': '/en/spaces',
   '/hospedaje': '/en/stay',
   '/retiros': '/en/retreats',
+  '/retiros-personalizados': '/en/personalized-retreats',
   '/experiencias': '/en/experiences',
   '/eventos': '/en/events',
   '/comunidad': '/en/community',

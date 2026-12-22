@@ -1,0 +1,36 @@
+{
+  "nights": [1, 2, 3],
+  "maxPeople": 8,
+  "activitiesPerNight": 3,
+  "mealsPerNight": 3,
+  "depositPercent": 50,
+  "minNoticeHours": 72,
+  "blockedNights": ["12-23", "12-24"],
+  "activityPrice": [700, 600, 500, 400],
+  "lodging": [
+    { "id": "hostal", "photo": "card-hormiguero", "name": { "es": "Hostal", "en": "Hostel" }, "note": { "es": "Una cama por persona", "en": "One bed per person" }, "single": [1180, 2360, 3540] },
+    { "id": "contenedor", "photo": "hab-contenedor-2", "name": { "es": "Contenedor", "en": "Container room" }, "note": { "es": "Una habitación por persona", "en": "One room per person" }, "single": [1950, 3890, 5840] },
+    { "id": "privada", "photo": "hab-agaves-1", "name": { "es": "Privada", "en": "Private room" }, "note": { "es": "Para una o dos personas", "en": "For one or two people" }, "single": [2370, 4740, 7110], "double": [1440, 2870, 4310] },
+    { "id": "deluxe", "photo": "hab-penthouse-1", "name": { "es": "Deluxe", "en": "Deluxe room" }, "note": { "es": "Para una o dos personas", "en": "For one or two people" }, "single": [2800, 5590, 8390], "double": [1650, 3300, 4950] }
+  ],
+  "activityGroups": [
+    { "name": { "es": "Cuerpo y movimiento", "en": "Body and movement" }, "items": [
+      { "id": "activacion", "photo": "ejercicio-grupo", "name": { "es": "Activación física y energética", "en": "Physical and energy activation" } },
+      { "id": "hielo", "photo": "temazcal-tinas", "name": { "es": "Baño de hielo guiado", "en": "Guided ice bath" } }
+    ] },
+    { "name": { "es": "Meditación y ritual", "en": "Meditation and ritual" }, "items": [
+      { "id": "meditacion", "photo": "meditacion-mujeres", "name": { "es": "Meditación guiada", "en": "Guided meditation" } },
+      { "id": "musica-medicina", "photo": "canto-ukulele", "name": { "es": "Meditación con música medicina", "en": "Meditation with medicine music" } },
+      { "id": "ritual", "photo": "altar-velas", "name": { "es": "Ritual para agradecer, soltar, celebrar y definir tu rumbo", "en": "Ritual to give thanks, let go, celebrate and set your course" } },
+      { "id": "temazcal", "photo": "esp-temazcal-1", "minPeople": 5, "name": { "es": "Temazcal", "en": "Temazcal" }, "note": { "es": "Desde 5 personas", "en": "From 5 people" } }
+    ] },
+    { "name": { "es": "Arte, música y tarot", "en": "Art, music and tarot" }, "items": [
+      { "id": "artes", "photo": "taller-pintura-2", "name": { "es": "Terapia de artes expresivas", "en": "Expressive arts therapy" }, "note": { "es": "Artes visuales, danza, música o combínalas", "en": "Visual arts, dance, music or a mix" } },
+      { "id": "tarot", "photo": "stock-tarot", "name": { "es": "Lectura de tarot", "en": "Tarot reading" } }
+    ] }
+  ],
+  "extras": [
+    { "id": "masaje", "price": 1500, "name": { "es": "Masaje", "en": "Massage" } },
+    { "id": "access-caballos", "price": 1000, "name": { "es": "Barras de access con caballos", "en": "Access Bars with horses" } }
+  ]
+}

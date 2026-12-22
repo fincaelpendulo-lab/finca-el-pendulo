@@ -1,0 +1,406 @@
+---
+// Personalized retreats (Umbral) with Magdalena Merino: video, budget calculator, prices, steps and questions.
+// Prices, rooms and activities in src/data/personalizados.json; the calculator logic in public/js/cotizador-retiro.js.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+import ColorSplit from '../components/ColorSplit.astro';
+import Photo from '../components/Photo.astro';
+import Button from '../components/Button.astro';
+import site from '../data/site.json';
+import p from '../data/personalizados.json';
+import { absolute, href } from '../lib/url';
+import { localize, type Lang } from '../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const es = lang === 'es';
+const path = localize('/retiros-personalizados', lang);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const v = Date.now().toString(36);
+const money = (n: number) => `$${n.toLocaleString('en-US')}`;
+const from = p.lodging[0].single[0] + p.activitiesPerNight * p.activityPrice[p.activityPrice.length - 1];
+
+const waText = es ? 'Hola, me interesa un retiro personalizado en Finca El Péndulo' : 'Hi, I am interested in a personalized retreat at Finca El Péndulo';
+const wa = `https://wa.me/${site.whatsapp.number}?text=${encodeURIComponent(waText)}`;
+
+const priceRows = p.lodging.flatMap((l) => [
+  { name: l.name[lang], who: es ? '1 persona' : '1 person', prices: l.single },
+  ...(l.double ? [{ name: l.name[lang], who: es ? '2 personas, precio por persona' : '2 people, price per person', prices: l.double }] : []),
+]);
+
+const steps: [string, string, string, string][] = es ? [
+  ['Elige noches y hospedaje', '1, 2 o 3 noches, en Hostal, Contenedor, Privada o Deluxe.', 'cabana-1', 'Cabañas de palapa iluminadas de noche'],
+  ['Elige tus actividades', 'Tres por noche, de la lista. Agrega extras si quieres.', 'cuencos-sonido', 'Mujer tocando cuencos de sonido'],
+  ['Elige tu fecha', 'Cualquier día, menos el 23 y 24 de diciembre, con al menos 72 horas de anticipación.', 'ventana-al-agavero', 'Ventana con vista a los agaves'],
+  ['Aparta con el 50%', 'Con tarjeta o transferencia. El resto se paga al llegar a la Finca.', 'osho-hut-arcoiris', 'Arcoíris sobre el Osho Hut'],
+] : [
+  ['Choose nights and room', '1, 2 or 3 nights in a Hostel bed, Container, Private or Deluxe room.', 'cabana-1', 'Thatched cabins lit at night'],
+  ['Choose your activities', 'Three per night, from the list. Add extras if you like.', 'cuencos-sonido', 'A woman playing sound bowls'],
+  ['Choose your date', 'Any day except December 23 and 24, at least 72 hours ahead.', 'ventana-al-agavero', 'A window looking out on the agaves'],
+  ['Hold it with 50%', 'By card or bank transfer. You pay the rest when you arrive at the Finca.', 'osho-hut-arcoiris', 'A rainbow over the Osho Hut'],
+];
+
+const faqs: [string, string][] = es ? [
+  ['¿Qué incluye el retiro?', 'Por cada noche: hospedaje, desayuno, comida y cena, y tres actividades a elegir. El jacuzzi siempre está incluido.'],
+  ['¿Puedo venir solo o sola?', 'Sí. El retiro es privado, de 1 a 8 personas: a solas, en pareja, en familia o con amigos.'],
+  ['¿Por qué baja el precio si somos más?', 'Las actividades se comparten entre el grupo. Una persona paga $700 por actividad; dos, $600 cada una; tres, $500; de cuatro en adelante, $400.'],
+  ['¿Con cuánta anticipación reservo?', 'Con al menos 72 horas. Apartas con el 50% y el resto se paga al llegar.'],
+  ['¿Qué fechas hay?', 'Cualquier día, menos el 23 y 24 de diciembre. Confirmamos la disponibilidad por WhatsApp.'],
+  ['¿Qué se paga aparte?', 'Los extras: masaje, $1,500, y barras de access con caballos, $1,000.'],
+  ['¿Cómo puedo pagar?', 'Con tarjeta o por transferencia. Los precios ya incluyen IVA.'],
+] : [
+  ['What does the retreat include?', 'For each night: your room, breakfast, lunch and dinner, and three activities of your choice. The jacuzzi is always included.'],
+  ['Can I come on my own?', 'Yes. The retreat is private, for 1 to 8 people: alone, as a couple, with family or with friends.'],
+  ['Why does the price drop with more people?', 'The group shares the activities. One person pays $700 MXN per activity; two pay $600 each; three, $500; four or more, $400.'],
+  ['How far ahead do I book?', 'At least 72 hours. You hold your date with 50% and pay the rest on arrival.'],
+  ['Which dates are open?', 'Any day except December 23 and 24. We confirm availability on WhatsApp.'],
+  ['What costs extra?', 'The extras: a massage, $1,500 MXN, and Access Bars with horses, $1,000 MXN.'],
+  ['How can I pay?', 'By card or bank transfer. Prices include VAT.'],
+];
+
+const title = es ? 'Retiros personalizados de 1 a 3 noches | Finca El Péndulo' : 'Personalized retreats, 1 to 3 nights | Finca El Péndulo';
+const description = es
+  ? 'Diseña tu retiro privado en Tepatitlán, Jalisco, con Magdalena Merino: elige noches, hospedaje y actividades, y calcula tu presupuesto en línea.'
+  : 'Design your private retreat in Tepatitlán, Jalisco, with Magdalena Merino: choose nights, room and activities, and get your budget online.';
+const schema = [
+  { '@type': 'Service', name: es ? 'Retiros personalizados' : 'Personalized retreats', description, serviceType: es ? 'Retiro privado' : 'Private retreat', url: absolute(path),
+    provider: { '@type': 'Organization', name: site.name, url: site.url }, areaServed: 'Tepatitlán de Morelos, Jalisco',
+    offers: { '@type': 'AggregateOffer', priceCurrency: 'MXN', lowPrice: from, url: absolute(path) } },
+  { '@type': 'VideoObject', name: es ? 'Cómo funcionan los retiros personalizados' : 'How personalized retreats work', description, thumbnailUrl: absolute('/video/retiros-personalizados.jpg'), contentUrl: absolute('/video/retiros-personalizados.mp4'), uploadDate: '2026-12-22T12:00:00-06:00', duration: 'PT50S' },
+  { '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+];
+
+const start = { room: 'privada', people: 2, nights: 2 };
+const config = {
+  lang, wa: site.whatsapp.number, start,
+  maxPeople: p.maxPeople, perNight: p.activitiesPerNight, meals: p.mealsPerNight, deposit: p.depositPercent,
+  noticeHours: p.minNoticeHours, blocked: p.blockedNights, activityPrice: p.activityPrice,
+  lodging: p.lodging.map((l) => ({ id: l.id, name: l.name[lang], single: l.single, double: l.double ?? null })),
+  activities: p.activityGroups.flatMap((g) => g.items).map((a) => ({ id: a.id, name: a.name[lang], min: (a as { minPeople?: number }).minPeople ?? 1 })),
+  extras: p.extras.map((x) => ({ id: x.id, name: x.name[lang], price: x.price })),
+};
+const less = es ? 'Quitar' : 'Remove';
+const more = es ? 'Agregar' : 'Add';
+---
+<BaseLayout lang={lang} path={path} title={title} description={description} ogImage="personalized-retreats" schema={schema}
+  breadcrumbs={[{ name: es ? 'Retiros' : 'Retreats', path: localize('/retiros', lang) }, { name: es ? 'Retiros personalizados' : 'Personalized retreats', path }]}>
+  <Hero lang={lang} image="danza-listones" alt={es ? 'Grupo tejiendo listones de colores alrededor de un poste en el jardín' : 'A group weaving coloured ribbons around a pole in the garden'}
+    eyebrow={es ? 'Umbral · Caminar hacia 2027' : 'Umbral · Walking towards 2027'} title={es ? 'Retiros personalizados' : 'Personalized retreats'}
+    thumbs={[
+      { image: 'yoga-exterior', alt: es ? 'Grupo sentado en círculo sobre tapetes de yoga' : 'A group sitting in a circle on yoga mats' },
+      { image: 'campo-de-agave', alt: es ? 'Campo de agave junto a la Finca' : 'Agave field beside the Finca' },
+    ]}>
+    {es ? 'Un retiro privado, diseñado por ti, para cerrar el año y empezar el que viene con rumbo.' : 'A private retreat, designed by you, to close the year and begin the next one with direction.'}
+    <Fragment slot="actions">
+      <Button href="#calculadora">{es ? 'Calcula tu retiro' : 'Calculate your retreat'}</Button>
+      <Button href="#video" variant="secondary">{es ? 'Ver el video' : 'Watch the video'}</Button>
+    </Fragment>
+  </Hero>
+
+  <section class="rp-film" id="video">
+    <div class="rp-film__text deep">
+      <p class="label">{es ? 'La experiencia' : 'The experience'}</p>
+      <h2 class="t-headline">{es ? 'Unos días en el campo, a tu manera' : 'A few days in the country, your way'}</h2>
+      <p class="t-lead">{es ? 'Descansa, agradece lo vivido, suelta, celebra y define el rumbo que sigue. Tú eliges cuántas noches te quedas, dónde duermes y qué actividades vives.' : 'Rest, give thanks for the year, let go, celebrate and choose where you go next. You decide how many nights you stay, where you sleep and which activities you do.'}</p>
+      <div class="cluster"><Button href="#calculadora">{es ? 'Calcula tu retiro' : 'Calculate your retreat'}</Button></div>
+    </div>
+    <div class="rp-film__video" data-film data-full={`${base}/video/retiros-personalizados.mp4`} data-label={es ? 'Video: cómo funcionan los retiros personalizados' : 'Video: how personalized retreats work (text in Spanish)'}>
+      <video data-bg-video src={`${base}/video/retiros-personalizados-previa.mp4`} poster={`${base}/video/retiros-personalizados-previa.jpg`} muted loop playsinline autoplay preload="metadata" width="720" height="1280" aria-hidden="true"></video>
+      <button type="button" class="fp-media-toggle" data-media-toggle aria-label={es ? 'Pausar video' : 'Pause video'}>
+        <svg class="icon-pause" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" fill="currentColor"/><rect x="8.5" y="1" width="3.5" height="12" fill="currentColor"/></svg>
+        <svg class="icon-play" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1l10 6-10 6z" fill="currentColor"/></svg>
+      </button>
+      <button type="button" class="rp-film__play" data-film-play>
+        <svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1l10 6-10 6z" fill="currentColor"/></svg>
+        <span>{es ? 'Ver con sonido, 50 segundos' : 'Watch with sound, 50 seconds'}</span>
+      </button>
+    </div>
+    <ul class="rp-film__mosaic">
+      <li class="rp-tile"><Photo name="grupo-circulo-agaves" alt={es ? 'Grupo pequeño platicando junto a los agaves' : 'A small group talking beside the agaves'} class="fp-img" sizes="(max-width: 900px) 50vw, 20vw" widths={[320, 480, 800]} /></li>
+      <li class="rp-tile rp-tile--fact deep fp-bg-ground"><strong>{es ? '1 a 3' : '1 to 3'}</strong><span>{es ? 'noches, las que elijas' : 'nights, as you choose'}</span></li>
+      <li class="rp-tile rp-tile--fact fp-bg-arena"><strong>{es ? '1 a 8' : '1 to 8'}</strong><span>{es ? 'personas: a solas, en pareja, en familia o con amigos' : 'people: alone, as a couple, with family or friends'}</span></li>
+      <li class="rp-tile"><Photo name="cena-mesa-larga" alt={es ? 'Cena a la luz de las velas en una mesa larga' : 'Candlelit dinner at a long table'} class="fp-img" sizes="(max-width: 900px) 50vw, 20vw" widths={[320, 480, 800]} /></li>
+      <li class="rp-tile"><Photo name="jacuzzi" alt={es ? 'Familia en el jacuzzi al aire libre' : 'A family in the outdoor jacuzzi'} class="fp-img" sizes="(max-width: 900px) 50vw, 20vw" widths={[320, 480, 800]} /></li>
+      <li class="rp-tile rp-tile--fact deep fp-bg-wood"><strong>3 + 3</strong><span>{es ? 'comidas y actividades por noche. El jacuzzi siempre está incluido' : 'meals and activities per night. The jacuzzi is always included'}</span></li>
+    </ul>
+  </section>
+
+  <section class="section section--arena" id="calculadora">
+    <div class="wrap">
+      <SectionHeader class="section-head" eyebrow={es ? 'Calculadora' : 'Calculator'} title={es ? 'Arma tu retiro y conoce tu presupuesto' : 'Build your retreat and see your budget'}>
+        {es ? 'Elige y el precio se actualiza al momento. Al final lo mandas por WhatsApp para agendar.' : 'Make your choices and the price updates as you go. Then send it on WhatsApp to book.'}
+      </SectionHeader>
+      <noscript><p>{es ? 'La calculadora necesita JavaScript. Los precios completos están más abajo.' : 'The calculator needs JavaScript. Full prices are listed below.'}</p></noscript>
+
+      <form class="rc" data-retreat-calc data-config={JSON.stringify(config)} novalidate>
+        <div class="rc__steps">
+          <fieldset class="rc__step">
+            <legend class="t-title">{es ? '1. Personas y noches' : '1. People and nights'}</legend>
+            <div class="rc__pair">
+              <div class="rc__count">
+                <span id="rc-people-l">{es ? 'Personas' : 'People'}</span>
+                <span class="rc__stepper" role="group" aria-labelledby="rc-people-l">
+                  <button type="button" data-people="-1" aria-label={es ? 'Una persona menos' : 'One person fewer'}>−</button>
+                  <output data-people-out>{start.people}</output>
+                  <button type="button" data-people="1" aria-label={es ? 'Una persona más' : 'One more person'}>+</button>
+                </span>
+              </div>
+              <div class="rc__chips" role="radiogroup" aria-label={es ? 'Noches' : 'Nights'}>
+                {p.nights.map((n) => <label><input type="radio" name="nights" value={n} checked={n === start.nights} /><span>{n} {es ? (n === 1 ? 'noche' : 'noches') : (n === 1 ? 'night' : 'nights')}</span></label>)}
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="rc__step">
+            <legend class="t-title">{es ? '2. Hospedaje' : '2. Room'}</legend>
+            <div class="rc__rooms">
+              {p.lodging.map((l) => (
+                <label class="rc__room">
+                  <input type="radio" name="room" value={l.id} checked={l.id === start.room} />
+                  <span class="rc__room-box">
+                    <Photo name={l.photo} alt="" class="ratio-3-2" sizes="(max-width: 600px) 50vw, 320px" widths={[320, 480, 640]} />
+                    <span class="rc__room-text"><span class="rc__name">{l.name[lang]}</span><span class="small">{l.note[lang]}</span><span class="small" data-room-price={l.id}></span></span>
+                  </span>
+                </label>
+              ))}
+            </div>
+            <div class="rc__chips rc__sharing" role="radiogroup" aria-label={es ? 'Cómo se reparten las habitaciones' : 'How you share the rooms'} data-sharing hidden>
+              <label><input type="radio" name="sharing" value="double" checked /><span>{es ? 'Compartida entre dos' : 'Two to a room'}</span></label>
+              <label><input type="radio" name="sharing" value="single" /><span>{es ? 'Una habitación por persona' : 'One room each'}</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="rc__step">
+            <legend class="t-title">{es ? '3. Actividades' : '3. Activities'}</legend>
+            <p class="muted" data-act-status aria-live="polite"></p>
+            {p.activityGroups.map((g) => (
+              <div class="rc__group">
+                <h3 class="label label--tight">{g.name[lang]}</h3>
+                <ul class="rc__acts">
+                  {g.items.map((a) => (
+                    <li class="rc__act" data-act={a.id}>
+                      <Photo name={a.photo} alt="" class="rc__thumb" sizes="(max-width: 900px) 50vw, 390px" widths={[240, 480, 800]} />
+                      <span class="rc__act-text"><span>{a.name[lang]}</span>{a.note && <span class="small">{a.note[lang]}</span>}</span>
+                      <span class="rc__stepper" role="group" aria-label={a.name[lang]}>
+                        <button type="button" data-step="-1" aria-label={`${less}: ${a.name[lang]}`}>−</button>
+                        <output>0</output>
+                        <button type="button" data-step="1" aria-label={`${more}: ${a.name[lang]}`}>+</button>
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </fieldset>
+
+          <fieldset class="rc__step">
+            <legend class="t-title">{es ? '4. Extras, si quieres' : '4. Extras, if you like'}</legend>
+            <ul class="rc__acts rc__acts--one">
+              {p.extras.map((x) => (
+                <li class="rc__act" data-extra={x.id}>
+                  <span class="rc__act-text"><span>{x.name[lang]}</span><span class="small">{money(x.price)}{es ? '' : ' MXN'}</span></span>
+                  <span class="rc__stepper" role="group" aria-label={x.name[lang]}>
+                    <button type="button" data-step="-1" aria-label={`${less}: ${x.name[lang]}`}>−</button>
+                    <output>0</output>
+                    <button type="button" data-step="1" aria-label={`${more}: ${x.name[lang]}`}>+</button>
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </fieldset>
+
+          <fieldset class="rc__step">
+            <legend class="t-title">{es ? '5. Tu fecha' : '5. Your date'}</legend>
+            <div class="form__row">
+              <div class="fp-field">
+                <label class="fp-field__label" for="rc-date">{es ? 'Llegada (opcional)' : 'Arrival (optional)'}</label>
+                <input class="fp-field__control" id="rc-date" name="date" type="date" aria-describedby="rc-date-msg rc-date-error" />
+                <span class="fp-field__msg" id="rc-date-msg">{es ? 'Con 72 horas de anticipación' : 'At least 72 hours ahead'}</span>
+                <span class="field-error" id="rc-date-error" role="alert"></span>
+              </div>
+              <div class="fp-field">
+                <label class="fp-field__label" for="rc-name">{es ? 'Tu nombre (opcional)' : 'Your name (optional)'}</label>
+                <input class="fp-field__control" id="rc-name" name="name" type="text" autocomplete="name" maxlength="80" />
+              </div>
+            </div>
+          </fieldset>
+        </div>
+
+        <aside class="rc__summary deep" id="presupuesto" aria-label={es ? 'Tu presupuesto' : 'Your budget'}>
+          <p class="label label--tight">{es ? 'Tu presupuesto' : 'Your budget'}</p>
+          <p class="rc__total"><span data-per-person></span> <span class="small" data-per-label></span></p>
+          <p data-headline class="rc__headline"></p>
+          <dl class="rc__lines" data-lines></dl>
+          <dl class="rc__lines rc__lines--total">
+            <div><dt data-total-label>{es ? 'Total del grupo' : 'Group total'}</dt><dd data-total></dd></div>
+            <div><dt>{es ? 'Apartas con el 50%' : 'Hold it with 50%'}</dt><dd data-deposit></dd></div>
+          </dl>
+          <a class="fp-btn fp-btn--primary fp-btn--block" data-calc-send data-track="whatsapp" href={wa} target="_blank" rel="noopener"><span>{es ? 'Agendar por WhatsApp' : 'Book on WhatsApp'}</span></a>
+          <p class="small">{es ? 'Precios en pesos mexicanos, con IVA incluido. Pagas con tarjeta o transferencia. Confirmamos fecha y disponibilidad por WhatsApp.' : 'Prices in Mexican pesos, VAT included. Pay by card or bank transfer. We confirm date and availability on WhatsApp.'}</p>
+        </aside>
+
+        <a class="rc__bar" href="#presupuesto"><span data-bar></span><span class="rc__bar-link">{es ? 'Ver presupuesto' : 'See budget'}</span></a>
+      </form>
+    </div>
+  </section>
+
+  <ColorSplit id="magdalena" tone="ground" image="magdalena-guitarra" alt={es ? 'Magdalena Merino toca la guitarra' : 'Magdalena Merino playing the guitar'} position="58% 30%" eyebrow={es ? 'Te acompaña en tu retiro' : 'Your guide'} title="Magdalena Merino">
+    <p>{es ? 'Filósofa, teóloga, especialista en desarrollo humano y terapeuta de artes expresivas, con formación en canto medicina, tarot, Qi Gong y trabajo energético.' : 'Philosopher, theologian, human development specialist and expressive arts therapist, trained in medicine song, tarot, Qi Gong and energy work.'}</p>
+    <p>{es ? 'Con más de 30 años dedicada a la formación y al desarrollo humano, integra el arte, el cuerpo, la música y el ritual como caminos para escuchar al alma y volver a la propia esencia.' : 'With more than 30 years devoted to teaching and human development, she brings together art, the body, music and ritual as ways to listen to the soul and return to one’s own essence.'}</p>
+  </ColorSplit>
+
+  <section class="section" id="precios">
+    <div class="wrap">
+      <SectionHeader class="section-head" eyebrow={es ? 'Precios' : 'Prices'} title={es ? 'Tu precio se arma con dos partes' : 'Your price has two parts'}>
+        {es ? 'El hospedaje con comidas, más tres actividades por noche. Entre más personas, menos paga cada una por actividad. IVA incluido.' : 'Your room with meals, plus three activities per night. The more people, the less each one pays per activity. VAT included.'}
+      </SectionHeader>
+      <div class="rp-prices">
+        <div class="rp-table">
+          <table>
+            <caption class="t-title">{es ? 'Hospedaje y comidas, por persona' : 'Room and meals, per person'}</caption>
+            <thead><tr><th scope="col">{es ? 'Habitación' : 'Room'}</th>{p.nights.map((n) => <th scope="col">{n} {es ? (n === 1 ? 'noche' : 'noches') : (n === 1 ? 'night' : 'nights')}</th>)}</tr></thead>
+            <tbody>{priceRows.map((r) => <tr><th scope="row">{r.name}<span class="small">{r.who}</span></th>{r.prices.map((n) => <td>{money(n)}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
+        <div class="rp-table">
+          <table>
+            <caption class="t-title">{es ? 'Cada actividad, por persona' : 'Each activity, per person'}</caption>
+            <thead><tr><th scope="col">{es ? 'Grupo' : 'Group'}</th><th scope="col">{es ? 'Precio' : 'Price'}</th></tr></thead>
+            <tbody>{p.activityPrice.map((n, i) => <tr><th scope="row">{i === p.activityPrice.length - 1 ? (es ? `${i + 1} personas o más` : `${i + 1} people or more`) : `${i + 1} ${es ? (i ? 'personas' : 'persona') : (i ? 'people' : 'person')}`}</th><td>{money(n)}</td></tr>)}</tbody>
+          </table>
+          <p class="muted rp-example">{es ? 'Ejemplo: una pareja en Privada, 2 noches: $2,870 de hospedaje y comidas + 6 actividades de $600 = $6,470 por persona.' : 'Example: a couple in a Private room, 2 nights: $2,870 for room and meals + 6 activities at $600 = $6,470 MXN per person.'}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--arena">
+    <div class="wrap">
+      <SectionHeader class="section-head" eyebrow={es ? 'Cómo reservar' : 'How to book'} title={es ? 'Reserva en cuatro pasos' : 'Book in four steps'} />
+      <ol class="cards rp-steps">
+        {steps.map(([h, d, img, alt], i) => (
+          <li>
+            <div class="rp-steps__photo"><Photo name={img} alt={alt} class="fp-img" sizes="(max-width: 520px) 100vw, (max-width: 1100px) 50vw, 25vw" widths={[320, 480, 800]} /><span aria-hidden="true">{i + 1}</span></div>
+            <h3 class="t-title">{h}</h3><p class="muted">{d}</p>
+          </li>
+        ))}
+      </ol>
+      <div class="actions">
+        <Button href="#calculadora">{es ? 'Calcula tu retiro' : 'Calculate your retreat'}</Button>
+        <Button href={wa} variant="secondary" track="whatsapp">{es ? 'Escríbenos por WhatsApp' : 'Message us on WhatsApp'}</Button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid-2">
+      <div class="stack">
+        <SectionHeader eyebrow={es ? 'Preguntas' : 'Questions'} title={es ? 'Antes de reservar' : 'Before you book'} />
+        <p class="muted">{es ? '¿Eres facilitador y buscas sede para tu grupo?' : 'Do you lead retreats and need a venue for your group?'} <a href={href(localize('/retiros', lang))}>{es ? 'Organiza tu retiro en la Finca' : 'Host your retreat at the Finca'}</a></p>
+      </div>
+      <div class="faq">{faqs.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}</div>
+    </div>
+  </section>
+
+  <script is:inline src={`${base}/js/cotizador-retiro.js?v=${v}`} defer></script>
+</BaseLayout>
+
+<style is:global>
+  .rp-film { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); --film: clamp(640px, 56vw, 820px); min-height: var(--film); }
+  .rp-film__text { display: flex; flex-direction: column; justify-content: center; gap: var(--space-5); padding: var(--space-7) var(--space-7) var(--space-7) var(--gutter); }
+  .rp-film__video { position: relative; height: var(--film); aspect-ratio: 9 / 16; background: var(--negro); overflow: hidden; }
+  .rp-film__video video { width: 100%; height: 100%; object-fit: cover; }
+  .rp-film__video .fp-media-toggle { right: var(--space-4); top: var(--space-4); background: rgba(30, 32, 24, 0.55); }
+  .rp-film__play { position: absolute; left: var(--space-4); right: var(--space-4); bottom: var(--space-4); min-height: 56px; display: flex; align-items: center; justify-content: center; gap: 12px; background: #fff; color: var(--negro); border: 0; font: var(--text-button); letter-spacing: 0.04em; cursor: pointer; }
+  .rp-film__play:hover { background: var(--corn); }
+  .rp-film__mosaic { list-style: none; margin: 0; padding: 0; height: var(--film); display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, minmax(0, 1fr)); }
+  .rp-tile { position: relative; overflow: hidden; min-width: 0; }
+  .rp-tile picture { display: block; height: 100%; }
+  .rp-tile--fact { display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; padding: var(--space-5); line-height: 1.4; }
+  .rp-tile--fact strong { font: 400 clamp(40px, 3.6vw, 56px)/1 var(--font-display); color: inherit; }
+
+  .rc { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: var(--space-7); align-items: start; }
+  .rc__steps { display: grid; gap: var(--space-7); min-width: 0; }
+  .rc__step { border: 0; margin: 0; padding: 0; min-width: 0; }
+  .rc__step legend { padding: 0 0 var(--space-4); }
+  .rc input[type="radio"] { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .rc__pair { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-6); align-items: center; }
+  .rc__count { display: flex; align-items: center; gap: var(--space-4); }
+  .rc__stepper { display: inline-flex; align-items: center; background: var(--surface); border: 1px solid var(--ink); flex: none; }
+  .rc__stepper button { width: 44px; height: 44px; border: 0; background: none; color: var(--ink); font: 400 20px/1 var(--font-text); cursor: pointer; }
+  .rc__stepper button:hover:not(:disabled) { background: var(--ink); color: var(--surface); }
+  .rc__stepper button:disabled { opacity: 0.3; cursor: not-allowed; }
+  .rc__stepper output { min-width: 28px; text-align: center; font-variant-numeric: tabular-nums; }
+  .rc__chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .rc__chips label { position: relative; cursor: pointer; }
+  .rc__chips span { display: flex; align-items: center; min-height: 46px; padding: 0 var(--space-4); background: var(--surface); border: 1px solid var(--ink); }
+  .rc__chips input:checked + span { background: var(--ink); color: var(--surface); }
+  .rc input:focus-visible + span { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+  .rc__sharing { margin-top: var(--space-4); }
+  .rc__rooms { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .rc__room { position: relative; cursor: pointer; display: block; }
+  .rc__room-box { display: flex; flex-direction: column; height: 100%; background: var(--surface); outline: 1px solid var(--hairline); outline-offset: -1px; }
+  .rc__room input:checked + .rc__room-box { outline: 3px solid var(--ground); outline-offset: -3px; }
+  .rc__room input:focus-visible + .rc__room-box { outline: 3px solid var(--ink); outline-offset: 2px; }
+  .rc__room-box picture { display: block; margin: 3px 3px 0; }
+  .rc__room-text { display: flex; flex-direction: column; gap: 4px; padding: 12px 16px 16px; }
+  .rc__name { font: var(--text-title); }
+  .rc__group { margin-top: var(--space-5); }
+  .rc__acts { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .rc__acts--one { margin-top: 0; grid-template-columns: 1fr; }
+  .rc__act { display: flex; flex-direction: column; background: var(--surface); padding: 3px 3px 0; }
+  .rc__act.is-on { outline: 3px solid var(--ground); outline-offset: -3px; }
+  .rc__act picture { display: block; }
+  .rc__thumb { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+  .rc__act-text { display: flex; flex-direction: column; gap: 2px; line-height: 1.35; padding: 12px 13px 0; }
+  .rc__act .rc__stepper { align-self: flex-start; margin: auto 13px 13px; border-color: var(--hairline); }
+  .rc__act .rc__act-text + .rc__stepper { margin-top: auto; }
+  .rc__act .rc__act-text { padding-bottom: 12px; }
+  .rc__acts--one .rc__act { flex-direction: row; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px; }
+  .rc__acts--one .rc__act .rc__act-text { padding: 0; }
+  .rc__acts--one .rc__act .rc__stepper { align-self: center; margin: 0; }
+  .rc__act.is-off .rc__act-text, .rc__act.is-off picture { opacity: 0.55; }
+  .rc__summary { position: sticky; top: calc(var(--header-height) + 16px); display: grid; gap: var(--space-4); padding: var(--space-6); scroll-margin-top: calc(var(--header-height) + 16px); }
+  .rc__total > span:first-child { font: 400 48px/1 var(--font-display); font-variant-numeric: tabular-nums; }
+  .rc__lines { margin: 0; border-top: 1px solid rgba(255, 255, 255, 0.4); }
+  .rc__lines > div { display: flex; justify-content: space-between; gap: var(--space-4); padding: 10px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.22); }
+  .rc__lines dd { margin: 0; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .rc__lines--total { margin-top: calc(-1 * var(--space-4)); border-top: 0; }
+  .rc__bar { display: none; }
+
+  .rp-prices { display: grid; grid-template-columns: 3fr 2fr; gap: var(--space-8); align-items: start; }
+  .rp-table table { width: 100%; border-collapse: collapse; }
+  .rp-table caption { text-align: left; padding-bottom: var(--space-4); }
+  .rp-table th, .rp-table td { padding: 14px 0; border-bottom: 1px solid var(--hairline); text-align: right; font-weight: 400; font-variant-numeric: tabular-nums; vertical-align: top; }
+  .rp-table th:first-child { text-align: left; }
+  .rp-table thead th { border-bottom-color: var(--ink); color: var(--label-ink); font: var(--text-caption); }
+  .rp-table th .small { display: block; }
+  .rp-example { margin-top: var(--space-5); }
+  .rp-steps { list-style: none; margin: 0; padding: 0; }
+  .rp-steps li { display: flex; flex-direction: column; gap: 8px; }
+  .rp-steps__photo { position: relative; aspect-ratio: 4 / 5; overflow: hidden; margin-bottom: 8px; }
+  .rp-steps__photo picture { display: block; height: 100%; }
+  .rp-steps__photo span { position: absolute; left: 0; bottom: 0; width: 64px; height: 64px; display: grid; place-items: center; background: var(--ground); color: #fff; font: 400 32px/1 var(--font-display); }
+
+  @media (min-width: 901px) and (max-width: 1240px) {
+    .rp-film { grid-template-columns: minmax(0, 1fr) auto; }
+    .rp-film__mosaic { grid-column: 1 / -1; height: auto; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 220px); }
+  }
+  @media (max-width: 900px) {
+    .rp-film { grid-template-columns: minmax(0, 1fr); }
+    .rp-film__text { padding: var(--space-8) var(--gutter); }
+    .rp-film__video { width: 100%; height: auto; max-height: 86vh; }
+    .rp-film__mosaic { height: auto; grid-template-rows: none; grid-auto-rows: minmax(190px, auto); }
+    .rp-tile > picture { position: absolute; inset: 0; }
+    .rp-tile--fact { padding: var(--space-4); }
+    .rc, .rp-prices { grid-template-columns: minmax(0, 1fr); }
+    .rc__summary { position: static; padding: var(--space-6) var(--space-5); margin: 0 calc(-1 * var(--gutter)); }
+    .rc__steps, .rc__summary, .rc__bar { grid-column: 1; }
+    .rc__steps { grid-row: 1; }
+    .rc__bar { grid-row: 1; align-self: end; position: sticky; bottom: 0; z-index: 5; display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 60px; margin: 0 calc(-1 * var(--gutter)) calc(-1 * var(--space-6)); padding: 8px 92px 8px var(--gutter); background: var(--surface-deep); color: #fff; text-decoration: none; }
+    .rc__bar:hover { color: #fff; }
+    .rc__bar-link { text-decoration: underline; text-underline-offset: 4px; font: var(--text-caption); white-space: nowrap; }
+    .rc__steps { padding-bottom: 72px; }
+  }
+  @media (max-width: 480px) { .rc__room-text { padding: 10px 12px 12px; } .rp-steps__photo { aspect-ratio: 3 / 2; } .rp-table th, .rp-table td { font-size: 15px; } }
+</style>

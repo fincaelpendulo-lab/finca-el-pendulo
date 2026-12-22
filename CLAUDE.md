@@ -39,6 +39,7 @@ Sitio de Finca El Péndulo (Tepatitlán de Morelos, Jalisco). Astro estático, e
 | Slider de espacios | `SpacesSlider.astro` (lista de `ids` de `espacios.json`), en Retiros |
 | Casos de éxito (logo, texto, fotos de sus retiros) | `src/data/casos.json` + logos en `src/assets/brand/<logo>.png`; `CasesSlider.astro` en Retiros; página `src/views/CasosExito.astro` |
 | Tipos de retiro (SEO: holísticos, yoga, empresariales, liderazgo…) | `src/data/retiros.json` → `types`; preguntas de Retiros en `src/views/Retiros.astro` |
+| Retiros personalizados (Umbral, con Magdalena Merino): precios, hospedaje, actividades y extras de la calculadora | `src/data/personalizados.json`; página `src/views/RetirosPersonalizados.astro`, cálculo y mensaje de WhatsApp en `public/js/cotizador-retiro.js` |
 | Day Pass y Sesión de fotos (precios, incluye) | `src/data/visitas.json` |
 | Reglamento (página /reglamento, enlazado en el pie) | `src/data/reglamento.json` |
 | Experiencias: cada actividad con foto y texto | `src/data/experiencias.json` → `details` |
@@ -49,7 +50,7 @@ Estructura copiada de mexisol.world (repo `~/Developer/mexisol-world`), con colo
 - Etiquetas en mayúsculas espaciadas (`.label`), titulares en Newsreader tipo oración, texto en Tenor Sans.
 - Piezas: `Hero` (HeroSplit: video + tarjeta + 2 fotos), `PageHeader` (banda de foto con velo verde), `ColorSplit` (GuideSplit: texto + foto a sangre), `SpaceCard` (foto, etiqueta, título, texto gris), `.tile`, `.photo-row`, `.deep` (panel agave-oscuro), `.rule-list`, `.faq`, `.card`.
 - Fondo blanco, `arena` para alternar; nunca dos bloques del mismo color juntos. Esquinas rectas, sin sombras, sin emojis. El mosaico (`TileBand`) va solo sobre el pie.
-- Menú (una sola fila desde 1360 px): Inicio, Quiénes somos (Nuestra historia, Voluntariado, Comunidad, Casos de éxito, Blog, Contacto), Hospedaje (Habitaciones, Day Pass, Sesión de fotos), Retiros, Experiencias, Espacios, Eventos, Galería. Experiencias y Eventos no despliegan.
+- Menú (una sola fila desde 1360 px): Inicio, Quiénes somos (Nuestra historia, Voluntariado, Comunidad, Casos de éxito, Blog, Contacto), Hospedaje (Habitaciones, Day Pass, Sesión de fotos), Retiros (Retiros para grupos, Retiros personalizados), Experiencias, Espacios, Eventos, Galería. Experiencias y Eventos no despliegan.
 - Inicio: hero, franja de fotos animada, Quiénes somos, Retiros/Eventos/Bodas, Hospedaje compacto, Experiencias, luego espacios, próximos eventos, casos de éxito, opiniones, blog, preguntas, ubicación.
 - Retiros: el paquete incluye hospedaje, 3 alimentos, coffee break y uso de espacios; sin tarifas publicadas. No mencionar "mil ceremonias". Estancias largas se eliminó.
 - Enlaces externos abren en otra pestaña (site.js). Botón flotante de WhatsApp en todas las páginas.
