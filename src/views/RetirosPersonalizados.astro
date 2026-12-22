@@ -1,5 +1,5 @@
 ---
-// Personalized retreats (Umbral) with Magdalena Merino: video, budget calculator, prices, steps and questions.
+// Personalized retreats with Magdalena Merino: video, budget calculator, prices, steps and questions.
 // Prices, rooms and activities in src/data/personalizados.json; the calculator logic in public/js/cotizador-retiro.js.
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Hero from '../components/Hero.astro';
@@ -41,7 +41,7 @@ const steps: [string, string, string, string][] = es ? [
 ];
 
 const faqs: [string, string][] = es ? [
-  ['¿Qué incluye el retiro?', 'Por cada noche: hospedaje, desayuno, comida y cena, y tres actividades a elegir. El jacuzzi siempre está incluido.'],
+  ['¿Qué incluye el retiro?', 'Por cada noche: hospedaje, desayuno, comida y cena, y tres actividades a elegir.'],
   ['¿Puedo venir solo o sola?', 'Sí. El retiro es privado, de 1 a 8 personas: a solas, en pareja, en familia o con amigos.'],
   ['¿Por qué baja el precio si somos más?', 'Las actividades se comparten entre el grupo. Una persona paga $700 por actividad; dos, $600 cada una; tres, $500; de cuatro en adelante, $400.'],
   ['¿Con cuánta anticipación reservo?', 'Con al menos 72 horas. Apartas con el 50% y el resto se paga al llegar.'],
@@ -49,7 +49,7 @@ const faqs: [string, string][] = es ? [
   ['¿Qué se paga aparte?', 'Los extras: masaje, $1,500, y barras de access con caballos, $1,000.'],
   ['¿Cómo puedo pagar?', 'Con tarjeta o por transferencia. Los precios ya incluyen IVA.'],
 ] : [
-  ['What does the retreat include?', 'For each night: your room, breakfast, lunch and dinner, and three activities of your choice. The jacuzzi is always included.'],
+  ['What does the retreat include?', 'For each night: your room, breakfast, lunch and dinner, and three activities of your choice.'],
   ['Can I come on my own?', 'Yes. The retreat is private, for 1 to 8 people: alone, as a couple, with family or with friends.'],
   ['Why does the price drop with more people?', 'The group shares the activities. One person pays $700 MXN per activity; two pay $600 each; three, $500; four or more, $400.'],
   ['How far ahead do I book?', 'At least 72 hours. You hold your date with 50% and pay the rest on arrival.'],
@@ -85,7 +85,7 @@ const more = es ? 'Agregar' : 'Add';
 <BaseLayout lang={lang} path={path} title={title} description={description} ogImage="personalized-retreats" schema={schema}
   breadcrumbs={[{ name: es ? 'Retiros' : 'Retreats', path: localize('/retiros', lang) }, { name: es ? 'Retiros personalizados' : 'Personalized retreats', path }]}>
   <Hero lang={lang} image="danza-listones" alt={es ? 'Grupo tejiendo listones de colores alrededor de un poste en el jardín' : 'A group weaving coloured ribbons around a pole in the garden'}
-    eyebrow={es ? 'Umbral · Caminar hacia 2027' : 'Umbral · Walking towards 2027'} title={es ? 'Retiros personalizados' : 'Personalized retreats'}
+    title={es ? 'Retiros personalizados' : 'Personalized retreats'}
     thumbs={[
       { image: 'yoga-exterior', alt: es ? 'Grupo sentado en círculo sobre tapetes de yoga' : 'A group sitting in a circle on yoga mats' },
       { image: 'campo-de-agave', alt: es ? 'Campo de agave junto a la Finca' : 'Agave field beside the Finca' },
@@ -120,8 +120,8 @@ const more = es ? 'Agregar' : 'Add';
       <li class="rp-tile rp-tile--fact deep fp-bg-ground"><strong>{es ? '1 a 3' : '1 to 3'}</strong><span>{es ? 'noches, las que elijas' : 'nights, as you choose'}</span></li>
       <li class="rp-tile rp-tile--fact fp-bg-arena"><strong>{es ? '1 a 8' : '1 to 8'}</strong><span>{es ? 'personas: a solas, en pareja, en familia o con amigos' : 'people: alone, as a couple, with family or friends'}</span></li>
       <li class="rp-tile"><Photo name="cena-mesa-larga" alt={es ? 'Cena a la luz de las velas en una mesa larga' : 'Candlelit dinner at a long table'} class="fp-img" sizes="(max-width: 900px) 50vw, 20vw" widths={[320, 480, 800]} /></li>
-      <li class="rp-tile"><Photo name="jacuzzi" alt={es ? 'Familia en el jacuzzi al aire libre' : 'A family in the outdoor jacuzzi'} class="fp-img" sizes="(max-width: 900px) 50vw, 20vw" widths={[320, 480, 800]} /></li>
-      <li class="rp-tile rp-tile--fact deep fp-bg-wood"><strong>3 + 3</strong><span>{es ? 'comidas y actividades por noche. El jacuzzi siempre está incluido' : 'meals and activities per night. The jacuzzi is always included'}</span></li>
+      <li class="rp-tile"><Photo name="aerea-agaves-cabanas" alt={es ? 'Vista aérea de las cabañas entre los agaves' : 'Aerial view of the cabins among the agaves'} class="fp-img" sizes="(max-width: 900px) 50vw, 20vw" widths={[320, 480, 800]} /></li>
+      <li class="rp-tile rp-tile--fact deep fp-bg-wood"><strong>3 + 3</strong><span>{es ? 'comidas y actividades por noche' : 'meals and activities per night'}</span></li>
     </ul>
   </section>
 

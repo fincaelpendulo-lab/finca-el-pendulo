@@ -22,7 +22,7 @@
       { "id": "meditacion", "photo": "meditacion-mujeres", "name": { "es": "Meditación guiada", "en": "Guided meditation" } },
       { "id": "musica-medicina", "photo": "canto-ukulele", "name": { "es": "Meditación con música medicina", "en": "Meditation with medicine music" } },
       { "id": "ritual", "photo": "altar-velas", "name": { "es": "Ritual para agradecer, soltar, celebrar y definir tu rumbo", "en": "Ritual to give thanks, let go, celebrate and set your course" } },
-      { "id": "temazcal", "photo": "esp-temazcal-1", "minPeople": 5, "name": { "es": "Temazcal", "en": "Temazcal" }, "note": { "es": "Desde 5 personas", "en": "From 5 people" } }
+      { "id": "temazcal", "photo": "esp-temazcal-1", "minPeople": 4, "name": { "es": "Temazcal", "en": "Temazcal" }, "note": { "es": "Desde 4 personas", "en": "From 4 people" } }
     ] },
     { "name": { "es": "Arte, música y tarot", "en": "Art, music and tarot" }, "items": [
       { "id": "artes", "photo": "taller-pintura-2", "name": { "es": "Terapia de artes expresivas", "en": "Expressive arts therapy" }, "note": { "es": "Artes visuales, danza, música o combínalas", "en": "Visual arts, dance, music or a mix" } },
