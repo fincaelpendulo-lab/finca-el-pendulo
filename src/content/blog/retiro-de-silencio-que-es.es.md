@@ -1,9 +1,9 @@
 ---
 title: "Retiro de silencio: qué es y qué esperar la primera vez"
 description: "Retiro de silencio: qué es, tipos (vipassana, zen, parcial), un día tipo, qué pasa los primeros días, qué llevar y cuándo no es buen momento."
-date: 2026-12-25
+date: 2026-12-31
 image: lago-jardin
-imageAlt: "El Lago Ávalon con una figura de Buda sobre una isla de piedras, entre papiros"
+imageAlt: "Figura de Buda sobre una isla de piedras, entre papiros"
 slug: retiro-de-silencio-que-es
 pair: what-is-a-silent-retreat
 og: post-retiro-de-silencio-que-es
@@ -93,7 +93,7 @@ En la Finca somos sede: tú diriges el retiro y nosotros ponemos los espacios, e
 - **El Osho Hut**, un salón circular de piedra, amplio, luminoso y silencioso.
 - **El Oráculo**, dieciséis pilares de ónix de Jalisco al aire libre, hecho para la reflexión.
 - **El Atrio del maestro**, donde se hacen meditaciones guiadas.
-- **Los senderos del Lago Ávalon** y el Jardín de Rosas, para caminar despacio.
+- **Los senderos de la Finca** y el Jardín de Rosas, para caminar despacio.
 - **Sammasati**, con una mesa de madera para 25 personas para comer juntos sin prisa.
 
 Puedes recorrerlos en [los espacios de la Finca](/espacios). Grupos de meditación ya han trabajado aquí: Viviendo a Tope trajo su retiro "Mindfulness en la vida cotidiana", con 45 personas, como cuentan sus [casos de éxito](/casos-de-exito).

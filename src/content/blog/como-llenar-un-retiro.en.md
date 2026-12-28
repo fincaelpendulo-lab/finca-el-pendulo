@@ -1,7 +1,7 @@
 ---
 title: "How to fill a retreat: a six-month promotion plan"
 description: "How to fill a retreat step by step: test the idea, open early-bird sales six months out, lean on referrals and partners, and what to do if it is half empty."
-date: 2026-12-23
+date: 2027-01-05
 image: grupo-osho-hut-circulo
 imageAlt: "A group of women sitting in a circle inside a round stone hall with stained-glass windows"
 slug: how-to-fill-a-retreat
@@ -93,7 +93,7 @@ This is a moment to check numbers and dates, not to panic. A quick guide:
 | You already cover your minimum | Run it; the empty places are your margin, not your loss |
 | Below your minimum, with a venue payment coming up | Decide whether to move the date or cancel before that payment |
 
-Learn your venue's payment schedule and cancellation policy from day one, and set your decision date before the next payment. At the Finca, for example, you pay 20% to hold the date, 30% one month before and 50% when the retreat begins; if you cancel, 50% of the amount paid is kept.
+Learn your venue's payment schedule and cancellation policy from day one, and set your decision date before the next payment. At the Finca, for example, you pay 20% to hold the date, 30% one month before and 50% when the retreat begins.
 
 So, **how to fill a retreat** in one line: community first, early bird early, consistency in the middle and conversations at the end.
 

@@ -1,9 +1,9 @@
 ---
 title: "What is a silent retreat? What to expect the first time"
 description: "What is a silent retreat? The main types, a typical day, what the first days feel like, what to pack, and when it's better to wait."
-date: 2026-12-25
+date: 2026-12-31
 image: lago-jardin
-imageAlt: "Lake Ávalon with a Buddha figure on a small stone island, framed by papyrus"
+imageAlt: "A Buddha figure on a small stone island, framed by papyrus"
 slug: what-is-a-silent-retreat
 pair: retiro-de-silencio-que-es
 og: post-retiro-de-silencio-que-es
@@ -93,7 +93,7 @@ At the Finca we're the venue: you lead the retreat, and we provide the spaces, l
 - **The Osho Hut**, a round stone hall that is wide, bright and quiet.
 - **The Oráculo**, sixteen open-air pillars of Jalisco onyx, made for reflection.
 - **The Atrio del maestro**, where guided meditations take place.
-- **The trails around Lake Ávalon** and the Rose Garden, for slow walking.
+- **The Finca's trails** and the Rose Garden, for slow walking.
 - **Sammasati**, with a wooden table for 25 to share meals without hurry.
 
 You can see them all on our [spaces page](/en/spaces). Meditation groups already work here: Viviendo a Tope brought its "Mindfulness in Everyday Life" retreat, with 45 people, as you'll see in our [success stories](/en/success-stories).

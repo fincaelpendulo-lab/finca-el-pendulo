@@ -1,7 +1,7 @@
 ---
 title: "Ritual de fin de año para cerrar ciclos: 5 pasos sencillos"
 description: "Un ritual de fin de año para cerrar ciclos en 5 pasos: inventario, carta de gratitud, soltar por escrito, una intención y una vela. Qué dice la ciencia."
-date: 2026-12-21
+date: 2026-12-28
 image: altar-velas
 imageAlt: "Velas encendidas entre flores moradas, ramas de pino y frutas sobre una mesa"
 slug: ritual-de-fin-de-ano-para-cerrar-ciclos
@@ -100,7 +100,7 @@ Con fuego, cuidado básico. Protección Civil de la UNAM pide, [según Excélsio
 
 Hacerlo con otras personas tiene su peso. Macouzet recuerda en la misma nota de la UNAM que las comidas, reuniones y viajes de fin de año fortalecen los lazos, y también que mirar atrás puede doler. Si tu año fue difícil, hazlo con alguien de confianza.
 
-Fuera de casa también ayuda: no hay pendientes a la vista. En la Finca, a poco más de una hora de Guadalajara, el [Círculo de fuego](/experiencias) es una de nuestras experiencias: un ritual nocturno alrededor del fuego para soltar lo que ya no sirve y fijar intenciones. Sammasati, al centro de la Finca, tiene espacio para fogatas, y el Lago Ávalon es buen lugar para el inventario del paso 1.
+Fuera de casa también ayuda: no hay pendientes a la vista. En la Finca, a poco más de una hora de Guadalajara, el [Círculo de fuego](/experiencias) es una de nuestras experiencias: un ritual nocturno alrededor del fuego para soltar lo que ya no sirve y fijar intenciones. Sammasati, al centro de la Finca, tiene espacio para fogatas, y el Atrio del maestro es buen lugar para el inventario del paso 1.
 
 Si quieres despedir el año aquí, hay una noche de [Año Nuevo en la Finca](/eventos) del 31 de diciembre al 1 de enero, con cena, fogata y concierto. Alguien que nos visitó lo escribió así en Google: "Sin duda una excelente opción en los Altos de Jalisco para desconectarse y valorar lo más importante de la vida".
 

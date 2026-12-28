@@ -1,7 +1,7 @@
 ---
 title: "Baño de sonido: qué es, cómo se vive y qué dice la ciencia"
 description: "Baño de sonido: qué es, qué instrumentos se usan, qué se siente en una sesión y qué encontró la investigación, sin promesas. Y cómo vivirlo en la Finca."
-date: 2026-12-16
+date: 2026-12-29
 image: cuencos-sonido
 imageAlt: "Una facilitadora toca cuencos y un tambor en el Osho Hut, con flores al frente"
 slug: bano-de-sonido-que-es
@@ -82,7 +82,7 @@ Y una idea de Sobo que vale la pena guardar: un baño de sonido no quita el estr
 
 En la Finca le llamamos [meditación acústica](/experiencias): un viaje de sonido con cuencos, tambores y otros instrumentos que acompaña la relajación profunda. El [Osho Hut](/espacios), un edificio circular de piedra recogida en la misma Finca, con techo de palma y piso de mármol, recibe meditaciones y conciertos de meditación y cuencos.
 
-Lo que cambia es todo lo que rodea a la sesión. Sales del Osho Hut y estás en seis hectáreas en Los Altos de Jalisco, a poco más de una hora de Guadalajara, con jardines, agaves y el Lago Ávalon. No hay tráfico que te regrese de golpe al ruido.
+Lo que cambia es todo lo que rodea a la sesión. Sales del Osho Hut y estás en seis hectáreas en Los Altos de Jalisco, a poco más de una hora de Guadalajara, entre jardines y agaves. No hay tráfico que te regrese de golpe al ruido.
 
 Puedes combinarla con otras prácticas de la Finca, como el yoga, el [temazcal](/blog/que-es-un-temazcal) o una clase de [kundalini](/blog/energia-kundalini). Una de nuestras reseñas en Google lo dice así: "Es perfecto para conectar con la naturaleza y contigo mismo".
 

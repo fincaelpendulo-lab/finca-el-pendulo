@@ -1,7 +1,7 @@
 ---
 title: "Breathwork: qué es y cómo practicarlo con cuidado"
 description: "Breathwork, qué es: tipos de respiración consciente (lenta, coherente, intensa), qué dice la ciencia, quién debe evitar la intensa y un ejercicio seguro."
-date: 2026-12-28
+date: 2027-01-02
 image: osho-hut-sala
 imageAlt: "Interior del Osho Hut con muros de piedra, vitrales y asientos de meditación en el piso"
 slug: breathwork-que-es

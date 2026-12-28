@@ -1,7 +1,7 @@
 ---
 title: "What is breathwork, and how to practise it safely"
 description: "What is breathwork? Slow, coherent and fast breathing explained, what the research shows, who should skip intense sessions, and a safe exercise to try."
-date: 2026-12-28
+date: 2027-01-02
 image: osho-hut-sala
 imageAlt: "Inside the Osho Hut: stone walls, stained-glass windows and floor meditation seats"
 slug: what-is-breathwork

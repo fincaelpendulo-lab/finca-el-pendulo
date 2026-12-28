@@ -1,7 +1,7 @@
 ---
 title: "What is a sound bath? How it feels and what research says"
 description: "What is a sound bath? The instruments, what a session feels like, what the research found (and didn't), and how to try one at a Finca in Jalisco, Mexico."
-date: 2026-12-16
+date: 2026-12-29
 image: cuencos-sonido
 imageAlt: "A facilitator plays singing bowls and a drum in the Osho Hut, with flowers in front"
 slug: what-is-a-sound-bath
@@ -82,7 +82,7 @@ One more point from Sobo worth keeping: a sound bath won't relieve long-term str
 
 At the Finca we call it [sound meditation](/en/experiences): a sound journey with bowls, drums and other instruments that supports deep relaxation. The [Osho Hut](/en/spaces), a round building of stone gathered on the Finca itself, with a palm roof and a marble floor, hosts meditations and sound bowl concerts.
 
-What changes is everything around the session. Step out of the Osho Hut and you're on six hectares in Los Altos de Jalisco, a little over an hour from Guadalajara, among gardens, blue agave and Lake Ávalon. No traffic to snap you back into the noise.
+What changes is everything around the session. Step out of the Osho Hut and you're on six hectares in Los Altos de Jalisco, a little over an hour from Guadalajara, among gardens and blue agave. No traffic to snap you back into the noise.
 
 You can pair it with other practices at the Finca, like yoga, a [temazcal](/en/blog/what-is-a-temazcal) or a [kundalini](/en/blog/kundalini-energy) class. One of our Google reviews puts it this way: "It is perfect for connecting with nature and with yourself."
 

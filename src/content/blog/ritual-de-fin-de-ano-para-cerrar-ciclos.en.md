@@ -1,7 +1,7 @@
 ---
 title: "An end of year reflection ritual in 5 simple steps"
 description: "An end of year reflection ritual in five steps: review your year, write a gratitude letter, let go on paper, set an intention and light a candle."
-date: 2026-12-21
+date: 2026-12-28
 image: altar-velas
 imageAlt: "Lit candles among purple flowers, pine branches and fruit on a table"
 slug: end-of-year-reflection-ritual
@@ -98,7 +98,7 @@ Basic fire safety applies. UNAM's civil protection office, [quoted by Excélsior
 
 Doing this with people you trust carries its own weight. Beatriz Macouzet, a psychologist at Mexico's national university (UNAM), notes in [UNAM Global](https://unamglobal.unam.mx/global_revista/el-ano-nuevo-significa-renovar-la-esperanza/) that year-end meals, gatherings and trips strengthen social bonds, and also that looking back can hurt. If your year was hard, do it with someone close.
 
-Being away from home helps too: no chores in sight. At the Finca, a little over an hour from Guadalajara, the [fire circle](/en/experiences) is one of our experiences: a night ritual around the fire to let go of what no longer serves and set intentions. Sammasati, at the heart of the Finca, has a fire pit, and the shore of Lake Ávalon is a good place for the year in review.
+Being away from home helps too: no chores in sight. At the Finca, a little over an hour from Guadalajara, the [fire circle](/en/experiences) is one of our experiences: a night ritual around the fire to let go of what no longer serves and set intentions. Sammasati, at the heart of the Finca, has a fire pit, and the Atrio del maestro is a good place for the year in review.
 
 If you'd like to see the year out here, there's a [New Year night at the Finca](/en/events) from December 31 to January 1, with dinner, a bonfire and a concert. One guest put it this way on Google: "Without a doubt an excellent choice in Los Altos de Jalisco to disconnect and value what matters most in life."
 

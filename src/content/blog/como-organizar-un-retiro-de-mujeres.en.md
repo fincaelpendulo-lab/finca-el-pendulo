@@ -73,7 +73,7 @@ Three ideas behind the table:
 A good agenda moves between words, body, hands and nature. These work well, and at the Finca they can be added to the package along with [the spaces](/en/spaces) you choose:
 
 - **Talking circle.** The heart of it all. Longman describes openings with a round of intentions and a talking piece, with no advice and no judgement.
-- **Movement.** Yoga, dance or a walk around Lake Ávalon. It helps people drop from the head into the body before they speak.
+- **Movement.** Yoga, dance or a walk around the Finca. It helps people drop from the head into the body before they speak.
 - **Making things by hand.** Pottery, painting or writing. The Finca's art studio has five pottery wheels and craft materials.
 - **[Temazcal](/en/temazcal).** Heat, steam and cold water. Anyone who is pregnant, has high blood pressure or a heart condition should check with their doctor first.
 - **Bonfire.** Anthropologist Polly Wiessner compared 174 conversations among the Ju/'hoan people of southern Africa in a [2014 PNAS study](https://doi.org/10.1073/pnas.1404212111). By day, talk was about practical matters; at night, around the fire, people sang, danced and told stories. That is why the fire suits your most intimate rounds.

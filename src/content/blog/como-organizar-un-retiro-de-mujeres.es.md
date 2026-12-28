@@ -73,7 +73,7 @@ Tres ideas detrás de la tabla:
 Una buena agenda alterna palabra, cuerpo, manos y naturaleza. Estas funcionan bien y en la Finca se pueden sumar al paquete, junto con [los espacios](/espacios) que elijas:
 
 - **Círculo de palabra.** El centro de todo. Longman describe aperturas con ronda de intenciones y un objeto que da la palabra, sin consejos ni juicios.
-- **Movimiento.** Yoga, danza o una caminata alrededor del Lago Ávalon. Ayuda a bajar de la cabeza al cuerpo antes de hablar.
+- **Movimiento.** Yoga, danza o una caminata por la Finca. Ayuda a bajar de la cabeza al cuerpo antes de hablar.
 - **Arte con las manos.** Cerámica, pintura o escritura. En la Finca el taller de arte tiene cinco tornos y materiales para manualidades.
 - **[Temazcal](/temazcal).** Calor, vapor y agua fría. Si alguna participante está embarazada, tiene presión alta o una enfermedad del corazón, que consulte a su médico antes.
 - **Fogata.** La antropóloga Polly Wiessner comparó 174 conversaciones del pueblo ju/'hoan de África del sur en un [estudio de 2014 en PNAS](https://doi.org/10.1073/pnas.1404212111): de día se hablaba de asuntos prácticos, y de noche, junto al fuego, se cantaba, se bailaba y se contaban historias. Por eso la fogata funciona para las rondas más íntimas.

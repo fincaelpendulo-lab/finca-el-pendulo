@@ -1,7 +1,7 @@
 ---
 title: "Cómo llenar un retiro: plan de promoción de 6 meses"
 description: "Cómo llenar un retiro paso a paso: valida la idea, abre preventa seis meses antes, usa WhatsApp y alianzas, y qué hacer si a seis semanas no llevas la mitad."
-date: 2026-12-23
+date: 2027-01-05
 image: grupo-osho-hut-circulo
 imageAlt: "Un grupo de mujeres sentadas en círculo dentro de una sala redonda de piedra con ventanas de vitral"
 slug: como-llenar-un-retiro
@@ -93,7 +93,7 @@ No es momento de entrar en pánico, sino de revisar números y fechas. Esta es u
 | Ya cubres tu mínimo | Haz el retiro; los lugares que faltan son tu margen, no tu pérdida |
 | No cubres tu mínimo y se acerca un pago a la sede | Decide si mueves la fecha o cancelas antes de ese pago |
 
-Conoce desde el principio los pagos y la política de cancelación de tu sede, y fija tu fecha de decisión antes del siguiente pago. En la Finca, por ejemplo, se paga el 20 % para reservar la fecha, el 30 % un mes antes y el 50 % al inicio del retiro; si cancelas, se retiene el 50 % de lo pagado.
+Conoce desde el principio los pagos y la política de cancelación de tu sede, y fija tu fecha de decisión antes del siguiente pago. En la Finca, por ejemplo, se paga el 20 % para reservar la fecha, el 30 % un mes antes y el 50 % al inicio del retiro.
 
 Así queda **cómo llenar un retiro** en una sola línea: comunidad primero, preventa pronto, constancia en medio y conversaciones al final.
 

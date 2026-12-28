@@ -143,7 +143,12 @@ async function verify(url) {
     if (!r || r.error) return errors.push(`PubMed ID not found: ${url}`);
     return notes.push(`PubMed ${pmid}: "${r.title}" (${r.source}, ${r.pubdate})`);
   }
-  const r = await fetchOk(url);
+  // Slow or busy sites drop a request now and then: try up to 3 times before calling the link broken.
+  let r = await fetchOk(url);
+  for (let i = 1; i < 3 && !r.ok && ![403, 404, 410, 429].includes(r.status); i++) {
+    await new Promise((ok) => setTimeout(ok, 2000 * i));
+    r = await fetchOk(url);
+  }
   if (!r.ok) (r.status === 403 || r.status === 429 ? warnings : errors).push(`Link returned ${r.status}: ${url}${r.status === 403 || r.status === 429 ? ' (blocked for scripts; confirm the page with WebFetch)' : ''}`);
 }
 
