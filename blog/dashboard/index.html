@@ -163,8 +163,8 @@ textarea{width:100%;min-height:120px;resize:vertical;border:1px solid var(--hair
     <main class="reader" id="reader">
       <div class="empty">
         <h2>Aquí aparece cada artículo</h2>
-        <p>El worker escribe los artículos antes de su fecha y los deja aquí, con su portada y sus textos para Instagram y Facebook. Elige uno de la lista para leerlo en español o en inglés, aprobarlo o pedir cambios.</p>
-        <p>Al aprobarlo queda programado: se publica solo el día que le toca y esa tarde sale en redes.</p>
+        <p>El worker escribe los artículos antes de su fecha y los deja aquí. Elige uno de la lista para leerlo en español o en inglés, aprobarlo o pedir cambios.</p>
+        <p>Al aprobarlo queda programado: se publica solo en el sitio el día que le toca.</p>
       </div>
     </main>
   </div>
@@ -271,26 +271,19 @@ function renderReader(){
                 ${p.angle ? `<p><b>Enfoque:</b> ${esc(p.angle)}</p>` : ''}
                 ${p.outline?.length ? `<p><b>Secciones:</b></p><ol>${p.outline.map((o)=>`<li>${esc(o)}</li>`).join('')}</ol>` : ''}`}
     </article>
-    ${(p.instagram || p.facebook || p.coverUrl) ? `<section class="social" aria-labelledby="so-h">
-      ${p.coverUrl ? `<img src="${esc(p.coverUrl)}" alt="Portada para redes">` : ''}
-      <div class="caps"><h2 id="so-h" style="font-size:24px">Para redes</h2>
-        <p class="hint">Sale en Instagram y Facebook el día que se publica, con esta portada. Al aprobar el artículo apruebas también estos textos.</p>
-        ${p.instagram ? `<div class="cap"><b>Instagram</b><p>${esc(p.instagram)}</p></div>` : ''}
-        ${p.facebook ? `<div class="cap"><b>Facebook</b><p>${esc(p.facebook)}</p></div>` : ''}
-      </div></section>` : ''}
     <section class="review" aria-labelledby="rv-h">
       <h2 id="rv-h">Revisión</h2>
       ${mine.length ? `<ul class="thread">${mine.map((q) => `
         <li data-kind="${esc(q.kind)}"><span class="when">${q.kind==='approve' ? 'Aprobado' : 'Cambios pedidos'} · ${stamp(q.at)}${q.state==='done' ? ' · atendido' : ' · pendiente'}</span>
           ${q.text ? `<span>${esc(q.text)}</span>` : ''}${q.reply ? `<span class="reply">${esc(q.reply)}</span>` : ''}</li>`).join('')}</ul>` : ''}
       ${reviewable && writable ? `
-        <label for="req-text" class="hint">¿Qué quieres cambiar? Aplica al español y al inglés, y a los textos de redes si lo dices, salvo que pidas otra cosa.</label>
-        <textarea id="req-text" placeholder="Ej.: El segundo párrafo es muy técnico. Menciona el Lago Ávalon. Cambia la foto por una de la palapa. El texto de Instagram, más corto."></textarea>
+        <label for="req-text" class="hint">¿Qué quieres cambiar? Aplica al español y al inglés, salvo que pidas otra cosa.</label>
+        <textarea id="req-text" placeholder="Ej.: El segundo párrafo es muy técnico. Menciona el Osho Hut. Cambia la foto por una de la palapa."></textarea>
         <div class="actions">
-          <button type="button" class="btn" id="approve" ${s!=='review'?'disabled':''}>Aprobar artículo y redes</button>
+          <button type="button" class="btn" id="approve" ${s!=='review'?'disabled':''}>Aprobar artículo</button>
           <button type="button" class="btn ghost" id="ask">Pedir cambios</button>
         </div>
-        <p class="hint">${s==='review' ? `Al aprobar, el worker lo programa: se publica solo el ${longDate(p.date)} y esa tarde sale en Instagram y Facebook.` : 'El worker está aplicando tus cambios. Lo verás aquí otra vez para revisar.'}</p>`
+        <p class="hint">${s==='review' ? `Al aprobar, el worker lo programa: se publica solo el ${longDate(p.date)}.` : 'El worker está aplicando tus cambios. Lo verás aquí otra vez para revisar.'}</p>`
       : `<p class="hint">${s==='planned'||s==='writing' ? 'Podrás revisarlo cuando el borrador esté listo.' : s==='published' ? 'Ya está publicado. Si quieres un cambio, pídelo en el chat.' : ['approved','scheduled'].includes(s) ? `Aprobado. Se publica el ${longDate(p.date)}.` : 'Solo lectura.'}</p>`}
     </section>`;
 }

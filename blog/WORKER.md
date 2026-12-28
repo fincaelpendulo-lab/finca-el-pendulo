@@ -5,7 +5,7 @@ Lo que hace la tarea programada "finca-blog-post", todos los días a las 07:00 y
 investiga y escribe. Al final reportas a Carlos en español.
 
 - Tablero: https://claude.ai/artifact/3uQc8JSiadkA6kaffktA4W (es el `dashboardUrl` de `blog/blog.config.json`) (su base se lee y escribe con la herramienta `ArtifactData`;
-  cárgala con ToolSearch "select:ArtifactData" si hace falta, y la herramienta `Artifact` para subir portadas).
+  cárgala con ToolSearch "select:ArtifactData" si hace falta).
 - Colecciones:
   - `posts/<slug>` (slug en español = nombre del archivo): un registro por artículo planeado. `status` es
     `planned` → `writing` → `review` → (`changes` → `revising` → `review`)* → `approved` → `scheduled` → `published`.
@@ -21,23 +21,26 @@ investiga y escribe. Al final reportas a Carlos en español.
 
 Consulta `requests` con `state == "open"`, del más viejo al más nuevo. Para cada uno:
 
-**approve** (aprueba el artículo y sus textos de redes)
+**approve** (aprueba el artículo)
 1. Busca el PR: `gh pr list --head blog/<slug> --state open --json number,url`.
-2. Corre `node scripts/blog/check-post.mjs <slug>` en un worktree de `origin/blog/<slug>` (como en el paso 6 del
-   redactor). Si falla, no fusiones: pon el artículo en `status: "review"`, `workerNote` con el problema, y contesta el
-   pedido.
+2. En un worktree de `origin/blog/<slug>`, fusiona primero `origin/main` (así usas el revisor actual, no el viejo de la
+   rama) y corre `node scripts/blog/check-post.mjs <slug>`. Si solo fallan enlaces o DOI, casi siempre es la red:
+   repítelo hasta 3 veces con un minuto de pausa y prueba cada enlace que falle con `curl`; si responden, sigue.
+   **Nunca le pidas a Carlos que vuelva a aprobar** por una falla así (2026-12-28: "Baño de sonido" se quedó sin salir por
+   eso): deja el pedido en `state: "open"` y reinténtalo en la siguiente ronda. Solo si hay un problema real del artículo,
+   ponlo en `status: "review"`, con `workerNote` explicándolo, y contesta el pedido.
+   Si la fecha del artículo ya pasó, dale el siguiente día sin artículo (cambia `date` en los dos idiomas).
 3. `gh pr merge <número> --squash`. Luego borra la rama remota: `git push origin --delete blog/<slug>`. El artículo
    tiene fecha futura: sale en su fecha (el workflow `publish-scheduled-posts.yml` dispara el rebuild esa mañana). Si
    su fecha es hoy o antes, sale con esta fusión.
 4. Actualiza el artículo: `status: "scheduled"` (o `"published"` si su fecha es hoy o antes y la página ya responde),
-   `prUrl`, `mergedAt`, `socialApproved: true`.
-5. Actualiza el pedido: `state: "done"`, `reply: "Programado para el <fecha>. Las historias de Instagram y Facebook salen ese día por la tarde."`, `doneAt`.
+   `prUrl`, `mergedAt`.
+5. Actualiza el pedido: `state: "done"`, `reply: "Programado para el <fecha>."`, `doneAt`.
 
 **changes**
 1. Pon el artículo en `status: "revising"`.
 2. Corre el agente `blog-writer` en modo **corregir** con la clave y el texto de Carlos, citado tal cual.
-3. Rehaz el registro: `node scripts/blog/review-doc.mjs post <slug>`. Si cambió la portada, sube
-   `blog/.review/<slug>.jpg` (paso 3) y usa el nuevo `coverUrl`.
+3. Rehaz el registro: `node scripts/blog/review-doc.mjs post <slug>`.
 4. Actualiza el artículo con el JSON (`ArtifactData update`, `file_path`), más `status: "review"` y `workerNote` = el
    resumen del redactor de lo que cambió.
 5. Actualiza el pedido: `state: "done"`, `reply` = ese mismo resumen, `doneAt`.
@@ -49,35 +52,12 @@ Para registros con `status: "scheduled"` y `date` ≤ hoy (hora de Guadalajara):
 Si a las 18:00 todavía no responde, corre `gh workflow run publish-scheduled-posts.yml` (el cron de GitHub se atrasa
 horas) y dilo en el reporte.
 
-## 2b. Comparte en historias de Instagram y Facebook (solo la ronda de las 18:00)
+## 2b. Redes: no se publica nada
 
-Carlos (2026-11-30): las imágenes del blog **nunca van al feed**, solo a **historias**, en Instagram y en Facebook.
-Por ahora las dos son historias directas (sin etiqueta de enlace). Para cada registro con `status: "published"`, `socialApproved: true` y sin
-`instagramAt` o sin `facebookAt`:
-
-1. Corre exactamente `node scripts/blog/social-post.mjs <slug>` como comando propio: sin `cd`, sin `&&`, sin pipes,
-   sin ruta absoluta (es la forma que Carlos permitió en `.claude/settings.local.json`). Solo lee la página pública y
-   `origin/main`. Sale con 1 si la página o la portada no están en línea; entonces sáltalo en esta ronda. Usa su
-   `imageUrl` (la portada 4:5) y el enlace del artículo.
-2. Hora: hoy a las 19:30 de Guadalajara (01:30 UTC del día siguiente).
-3. **Facebook (historia directa):** carga `mcp__ghl-finca__social-media-posting_create-post` con ToolSearch y llámalo con
-   `body_accountIds`: `["6966db56dc16902491c0797b_Lkub474FFDoFMTUzhNv6_304562243339728_page"]`, `body_userId`:
-   `fM6mwsk0GnRVkkDD3Ljr`, `body_type`: `story`, `body_status`: `scheduled`, `body_scheduleDate`: la hora del punto 2
-   en ISO UTC, `body_media`: `[{"url": "<imageUrl>", "type": "image/jpeg"}]`, sin `body_summary` (las historias no
-   llevan texto).
-4. **Instagram (historia directa):** la misma llamada con `body_accountIds`:
-   `["6966db74b14dd44b4f642e4c_Lkub474FFDoFMTUzhNv6_17841407999426561"]` (@fincaelpendulooficial), `body_type`:
-   `story`, sin `body_summary`. (Lo ideal sería historia por notificación para que Carlos agregue la etiqueta de enlace,
-   `instagramPostDetails.publishViaPushNotification`, pero la herramienta MCP de GHL manda ese campo como texto y GHL lo
-   ignora, probado el 2026-11-30. Carlos eligió historias directas mientras tanto.)
-5. El resultado no trae id. Búscalo con `social-media-posting_get-posts` (rango de hoy y mañana, tipo todos, tipo de
-   post `story`). Actualiza el registro: `instagramAt`/`facebookAt` (su `scheduleDate`) e `instagramPostId`/`facebookPostId` (`_id`).
-6. Anota cada uno en `marketing/publicacion-ghl.json` (`pieza: "BLOG-<slug>"`, `red`, `tipo: "story"`, `fecha_utc`,
-   `estado`, `ghl_id`, `enlace`) para que el equipo de redes lo vea en su calendario.
-- Nunca `body_type: "post"` para el blog. Nunca llames `edit-post` sobre un borrador (en MexiSol, poner un borrador en
-  `deleted` lo publicó). Nunca hagas posts de prueba; si algo sale mal, Carlos lo borra en la red. Si GHL falla, no
-  reintentes en la misma ronda; di por qué. Si dice que la conexión expiró, pídele a Carlos que reconecte la cuenta en
-  el Social Planner.
+Carlos (2026-12-15): **ninguna publicación del blog va a redes**, ni feed ni historias, en ninguna red. No llames
+`social-media-posting_create-post` para el blog ni anotes piezas `BLOG-*` en `marketing/publicacion-ghl.json`. Si en el
+futuro Carlos pide volver a compartirlos, antes había historias directas en Instagram y Facebook a las 19:30 (ver el
+historial de git de este archivo).
 
 ## 3. Escribe por adelantado (solo la ronda de las 07:00)
 
@@ -91,9 +71,8 @@ Meta: cada artículo está en el tablero para revisión al menos 7 días antes d
 3. Para cada uno: pon `status: "writing"`, corre el agente `blog-writer` en modo **escribir** con esa clave. Cuando su
    PR esté abierto:
    - `node scripts/blog/review-doc.mjs post <slug>`
-   - Sube la portada: `Artifact` con `action: "publish"`, `url` = el tablero, `asset: true`,
-     `file_path: blog/.review/<slug>.jpg`. Toma la `url` del resultado como `coverUrl`.
-   - Actualiza el registro con `blog/.review/<slug>.json`, más `coverUrl`, `prUrl`, `status: "review"` y `workerNote`
+   - No subas la portada al tablero: Carlos quitó de ahí la imagen y los textos para redes (2026-12-28).
+   - Actualiza el registro con `blog/.review/<slug>.json`, más `prUrl`, `status: "review"` y `workerNote`
      = las notas del redactor para Carlos (qué revisar, fuentes por tipo).
    - Si el redactor falló, regresa `status: "planned"` y di por qué en el reporte.
 4. Si falta el plan del mes siguiente y hoy es 25 o después, di que hay que correr el planeador (tiene su propia tarea).
@@ -103,6 +82,6 @@ Meta: cada artículo está en el tablero para revisión al menos 7 días antes d
 - Nunca push a `main` tú mismo. Solo se fusiona por un pedido `approve` del tablero.
 - Nunca fusiones un PR cuya revisión falla. Nunca force-push.
 - No toques el trabajo sin guardar del checkout principal; todo el trabajo de git va en worktrees.
-- Nada sale a redes sin `socialApproved: true`.
-- Reporte (español, unas líneas): qué fusionaste, qué corregiste, qué escribiste, qué se agendó en redes, qué espera a
+- Nada del blog sale a redes (2b).
+- Reporte (español, unas líneas): qué fusionaste, qué corregiste, qué escribiste, qué espera a
   Carlos, con el enlace al tablero.
