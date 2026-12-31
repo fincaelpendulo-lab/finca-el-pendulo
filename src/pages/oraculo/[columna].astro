@@ -1,0 +1,155 @@
+---
+// Oráculo Geomántico: one card per column, reached only by the QR on the column
+// (/oraculo/<slug>). Standalone page: no site header, footer, pop-ups or tracking;
+// not indexed and not in the sitemap. Content in src/data/oraculo.json.
+import '../../styles/tokens.css';
+import '@fontsource-variable/newsreader/opsz.css';
+import '@fontsource-variable/newsreader/opsz-italic.css';
+import { Image } from 'astro:assets';
+import OraculoCarta from '../../components/OraculoCarta.astro';
+import simbolo from '../../assets/brand/simbolo-negro.png';
+import data from '../../data/oraculo.json';
+import site from '../../data/site.json';
+import { href } from '../../lib/url';
+
+export function getStaticPaths() {
+  return data.columnas.map((c) => ({ params: { columna: c.slug }, props: { c } }));
+}
+const { c } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const rich = (s: string) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>');
+// The carousel starts with the columns that follow this one, so each card suggests different ones.
+const i = data.columnas.findIndex((o) => o.slug === c.slug);
+const otras = [...data.columnas.slice(i + 1), ...data.columnas.slice(0, i)];
+const csp = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'";
+---
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content={csp} />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>{`${c.nombre}: ${c.subtitulo} | Oráculo Geomántico`}</title>
+  <meta name="description" content={`${c.nombre}, columna del Oráculo Geomántico de ${site.name}.`} />
+  <link rel="icon" href={`${base}/favicon.ico`} sizes="32x32" />
+  <link rel="icon" href={`${base}/icons/icon.svg`} type="image/svg+xml" />
+  <meta name="theme-color" content="#2f3a2b" />
+</head>
+<body>
+  <main class="oraculo">
+    <header><OraculoCarta c={c} /></header>
+
+    <article class="lectura">
+      {c.texto.map((p) => <p set:html={rich(p)} />)}
+
+      <h2><span>Para contemplar</span></h2>
+      <ul>
+        {c.contemplar.map((q) => <li>{q}</li>)}
+      </ul>
+
+      <h2><span>El Oráculo susurra…</span></h2>
+      <p class="susurro">«{c.susurro}»</p>
+
+      <div class="lunas" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></div>
+    </article>
+
+    <nav class="otras" aria-labelledby="otras-titulo" data-carrusel>
+      <h2 id="otras-titulo"><span>Explora otras columnas</span></h2>
+      <ul>
+        {otras.map((o, n) => (
+          <li style={`--n:${Math.min(n, 5)}`}>
+            <a href={href(`/oraculo/${o.slug}`)} aria-label={`${o.nombre}: ${o.subtitulo}`}>
+              <OraculoCarta c={o} mini />
+              <span class="rotulo" aria-hidden="true">{o.nombre}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+
+    <footer class="pie">
+      <a href={href('/')}>
+        <Image src={simbolo} alt="" width={44} />
+        <span>{site.name}</span>
+      </a>
+    </footer>
+  </main>
+  <script is:inline src={`${base}/js/oraculo.js`} defer></script>
+</body>
+</html>
+
+<style>
+  :global(html) { -webkit-text-size-adjust: 100%; }
+  :global(body) {
+    margin: 0;
+    background: #262d22;
+    color: #2a2418;
+    font-family: var(--font-display);
+    --oro: #c8962e;
+    --oro-claro: #f3cf6b;
+    --oro-oscuro: #8a5e12;
+    --verde: #1f3a24;
+    --pergamino: #f8e9c4;
+  }
+  .oraculo { max-width: 560px; margin: 0 auto; background: var(--pergamino); container-type: inline-size; }
+  p, h1, h2, ul { margin: 0; }
+
+  /* The reading: same parchment and gold frame, real text at a comfortable size. */
+  .lectura {
+    margin: 0 10px; padding: 34px 22px 30px;
+    border: 1px solid var(--oro); outline: 1px solid rgba(200, 150, 46, 0.45); outline-offset: 4px;
+    background: radial-gradient(ellipse at 50% 0%, #fdf3d6 0%, #f8e9c4 55%, #f3dcaa 100%);
+    font-size: 1.1875rem; line-height: 1.5;
+  }
+  .lectura p { white-space: pre-line; }
+  .lectura p + p { margin-top: 0.95em; }
+  .lectura :global(strong) { font-weight: 650; color: var(--verde); }
+  h2 { display: flex; align-items: center; gap: 12px; margin: 40px 0 20px; font-size: 1.375rem; font-style: italic; font-weight: 500; color: #3a2c12; }
+  h2::before, h2::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--oro)); }
+  h2::after { transform: scaleX(-1); }
+  h2 span { padding: 5px 18px 7px; border: 1px solid var(--oro); border-radius: 999px; background: rgba(243, 207, 107, 0.28); white-space: nowrap; }
+  ul { list-style: none; padding: 0; display: grid; gap: 14px; }
+  li { position: relative; padding-left: 24px; }
+  li::before { content: ''; position: absolute; left: 3px; top: 0.55em; width: 8px; height: 8px; background: var(--oro); transform: rotate(45deg); }
+  .susurro { font-size: 1.3125rem; font-style: italic; text-align: center; line-height: 1.4; color: var(--verde); text-wrap: balance; }
+  .lunas { display: flex; justify-content: center; align-items: center; gap: 6px; margin-top: 36px; }
+  .lunas b { display: block; width: 18px; height: 18px; border-radius: 50%; }
+  .lunas b:nth-child(3) { width: 26px; height: 26px; background: radial-gradient(circle at 35% 30%, #fff3b8, #f5c84a 40%, #c98a17); }
+  .lunas b:nth-child(1), .lunas b:nth-child(2) { box-shadow: inset -5px 0 0 0 var(--oro); }
+  .lunas b:nth-child(4), .lunas b:nth-child(5) { box-shadow: inset 5px 0 0 0 var(--oro); }
+  .lunas b:nth-child(1), .lunas b:nth-child(5) { width: 13px; height: 13px; box-shadow: inset -4px 0 0 0 var(--oro); }
+  .lunas b:nth-child(5) { box-shadow: inset 4px 0 0 0 var(--oro); }
+
+  /* The other fifteen columns: one row of miniature cards, four in view, that slides sideways. */
+  .otras { padding: 6px 0 8px; overflow: hidden; }
+  .otras h2 { margin: 34px 14px 20px; }
+  .otras ul {
+    --gap: 8px; --lado: 12px;
+    display: flex; gap: var(--gap); padding: 6px var(--lado) 12px;
+    overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: var(--lado);
+    -webkit-overflow-scrolling: touch; scrollbar-width: none; overscroll-behavior-x: contain;
+  }
+  .otras ul::-webkit-scrollbar { display: none; }
+  /* Four whole cards and a sliver of the fifth, so it reads as something to slide. */
+  .otras li { flex: 0 0 calc((100% - var(--lado) - 4 * var(--gap)) / 4.22); padding: 0; scroll-snap-align: start; }
+  .otras li::before { content: none; }
+  .otras a { display: block; text-decoration: none; color: var(--verde); -webkit-tap-highlight-color: transparent; }
+  .otras a :global(.carta) { border-radius: 4px; box-shadow: 0 2px 8px rgba(70, 45, 5, 0.32); transition: transform 0.25s ease, box-shadow 0.25s ease; }
+  .otras a:hover :global(.carta), .otras a:active :global(.carta) { transform: translateY(-3px); box-shadow: 0 7px 14px rgba(70, 45, 5, 0.36); }
+  .otras a:focus-visible { outline: 2px solid var(--verde); outline-offset: 3px; }
+  .rotulo { display: block; margin-top: 7px; font-size: 0.75rem; font-weight: 600; line-height: 1.15; text-align: center; text-wrap: balance; }
+  /* With the script on: the cards deal in one after another when the row comes into view. */
+  .otras:global(.anim) li { opacity: 0; transform: translateX(46px) rotate(5deg); }
+  .otras:global(.anim.visible) li { animation: reparte 0.7s cubic-bezier(0.2, 0.8, 0.25, 1) forwards; animation-delay: calc(var(--n) * 110ms); }
+  @keyframes reparte { to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) {
+    .otras:global(.anim) li { opacity: 1; transform: none; animation: none; }
+    .otras a :global(.carta) { transition: none; }
+  }
+
+  .pie { padding: 26px 16px 34px; text-align: center; }
+  .pie a { display: inline-flex; flex-direction: column; align-items: center; gap: 8px; color: #4a3a1c; text-decoration: none; font-size: 0.8125rem; letter-spacing: 0.2em; text-transform: uppercase; }
+  .pie :global(img) { width: 44px; height: auto; opacity: 0.8; }
+</style>

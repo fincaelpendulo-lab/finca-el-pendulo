@@ -16,7 +16,7 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
-      filter: (page) => !/\/(40[34]|gracias|thank-you)\/?$/.test(page),
+      filter: (page) => !/\/(40[34]|gracias|thank-you)\/?$/.test(page) && !/\/oraculo\//.test(page),
     }),
   ],
   image: {

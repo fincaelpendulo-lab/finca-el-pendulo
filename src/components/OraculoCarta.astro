@@ -1,0 +1,69 @@
+---
+// The face of an Oráculo Geomántico card: the template, the figure (dots) on the medallion
+// and on the diamond of the column, and the name on the blank parchment. Every size is in
+// cqw, so the same markup works full width and as a miniature (`mini`) in the carousel.
+import { Image } from 'astro:assets';
+import plantilla from '../assets/oraculo/plantilla.jpg';
+interface Props { c: { nombre: string; subtitulo: string; cita: string; figura: number[] }; mini?: boolean }
+const { c, mini = false } = Astro.props;
+// Long words (Conjunctio, Acquisitio) get a smaller size so the name never overflows.
+const largo = Math.max(...c.nombre.split(' ').map((w) => w.length));
+const tam = Math.min(9.6, 76 / largo).toFixed(2);
+const Nombre = mini ? 'p' : 'h1';
+---
+<div class:list={['carta', { mini }]}>
+  {mini
+    ? <Image src={plantilla} alt="" widths={[160, 320]} sizes="140px" loading="lazy" />
+    : <Image src={plantilla} alt="" widths={[480, 768, 1024]} sizes="(max-width: 560px) 100vw, 560px" loading="eager" fetchpriority="high" />}
+  {['runa-circulo', 'runa-rombo'].map((pos) => (
+    <div class={`runa ${pos}`} aria-hidden="true">
+      {c.figura.map((n) => <div class="fila">{Array.from({ length: n }).map(() => <span></span>)}</div>)}
+    </div>
+  ))}
+  <div class="titulo">
+    <p class="sello">Oráculo Geomántico<span>Columna</span></p>
+    <Nombre class="nombre" style={`font-size:${tam}cqw`}>{c.nombre}</Nombre>
+    <p class="subtitulo">{c.subtitulo}</p>
+    <div class="filete" aria-hidden="true"><i></i></div>
+    <p class="cita">«{c.cita}»</p>
+    <div class="filete" aria-hidden="true"><i></i></div>
+  </div>
+  {!mini && <p class="sigue" aria-hidden="true">Desliza para leer</p>}
+</div>
+
+<style>
+  .carta { position: relative; aspect-ratio: 2 / 3; overflow: hidden; container-type: inline-size; --oro: #c8962e; --oro-oscuro: #8a5e12; --verde: #1f3a24; }
+  .carta :global(img) { display: block; width: 100%; height: 100%; object-fit: cover; }
+  p, h1 { margin: 0; }
+  .runa { position: absolute; display: flex; flex-direction: column; align-items: center; transform: translate(-50%, -50%); }
+  .runa .fila { display: flex; justify-content: center; }
+  .runa span {
+    display: block; border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #fff3b8 0%, #f5c84a 32%, #c98a17 70%, #8a5a0c 100%);
+    box-shadow: 0 0.2cqw 0.5cqw rgba(60, 35, 0, 0.55);
+  }
+  .runa-circulo { left: 19%; top: 7.95%; gap: 1.1cqw; }
+  .runa-circulo .fila { gap: 1.7cqw; }
+  .runa-circulo span { width: 2.7cqw; height: 2.7cqw; }
+  .runa-rombo { left: 14.9%; top: 31.6%; gap: 0.9cqw; }
+  .runa-rombo .fila { gap: 1.3cqw; }
+  .runa-rombo span { width: 2.1cqw; height: 2.1cqw; }
+
+  .titulo {
+    position: absolute; left: 38%; right: 6.5%; top: 6%; bottom: 14%;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; gap: 2.6cqw;
+  }
+  .sello { font-size: 3.1cqw; letter-spacing: 0.16em; text-transform: uppercase; color: #4a3a1c; line-height: 1.5; }
+  .sello span { display: block; letter-spacing: 0.3em; color: var(--oro-oscuro); }
+  .nombre { line-height: 0.98; font-weight: 600; letter-spacing: 0.02em; text-transform: uppercase; color: var(--verde); text-wrap: balance; }
+  .subtitulo { font-size: 6cqw; font-style: italic; line-height: 1.15; color: #3a2c12; }
+  .cita { font-size: 4.7cqw; font-style: italic; line-height: 1.32; color: #3a2c12; text-wrap: balance; }
+  .filete { width: 78%; height: 1px; background: linear-gradient(90deg, transparent, var(--oro) 20%, var(--oro) 80%, transparent); position: relative; }
+  .filete i { position: absolute; left: 50%; top: 50%; width: 1.6cqw; height: 1.6cqw; background: var(--oro); transform: translate(-50%, -50%) rotate(45deg); }
+  .sigue {
+    position: absolute; left: 34%; right: 22%; bottom: 7.5%; text-align: center;
+    font-size: 2.9cqw; letter-spacing: 0.22em; text-transform: uppercase; color: var(--oro-oscuro);
+  }
+  .sigue::after { content: ''; display: block; width: 1.8cqw; height: 1.8cqw; margin: 1.2cqw auto 0; border-right: 1px solid currentColor; border-bottom: 1px solid currentColor; transform: rotate(45deg); }
+</style>

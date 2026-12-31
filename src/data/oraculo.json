@@ -1,0 +1,385 @@
+{
+  "_nota": "Oráculo Geomántico: una tarjeta por columna en /oraculo/<slug>. 'figura' son las 4 filas de puntos de arriba abajo (1 o 2). En 'texto', cada elemento es un párrafo; **así** va en negritas y *así* en cursivas. Textos del PDF 'Oráculo Geomántico de Finca' (capítulo 3). No cambiar un 'slug' ya publicado: los QR impresos apuntan a él.",
+  "columnas": [
+    {
+      "slug": "via",
+      "nombre": "Vía",
+      "figura": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "subtitulo": "El Camino",
+      "cita": "El camino no revela el destino, sólo muestra el siguiente paso.",
+      "texto": [
+        "Has llegado a **Vía**, el símbolo del camino, del movimiento y de la confianza. Si esta figura te ha llamado, quizá la vida no intenta mostrarte a dónde llegarás sino cuál es el siguiente paso que te corresponde dar. La mente desea conocer todo el recorrido antes de comenzar. Sin embargo, el verdadero camino rara vez se presenta así, más bien se va revelando mientras lo recorres.",
+        "El Tao llama a este principio *Wu Wei*: actuar sin forzar. No significa permanecer inmóvil, sino dejar de empujar aquello que no fluye y aprender a reconocer cuando la vida abre una puerta de manera natural. Tal vez has estado insistiendo, luchando o intentando resolver una situación por la fuerza, Vía te invita a cambiar de actitud.",
+        "Imagina que sales en un barco a observar ballenas. Sabes que están bajo el agua, pero no sabes cuál aparecerá ni en qué momento emergerá. No tiene sentido remover el agua desesperadamente tratando de descubrir dónde están. El mar es inmenso. Incluso podrías estar buscando en un sitio mientras la ballena aparece justo al otro lado del barco. Lo único que puedes hacer es permanecer presente: con tu cámara lista, con los ojos abiertos, con tranquilidad. Así, cuando la ballena emerja, estás preparado para verla. Así también se presentan las oportunidades en la vida. No aparecen cuando las perseguimos, sino cuando estamos lo suficientemente presentes como para reconocerlas. Cuando una puerta se abre con naturalidad y, al mismo tiempo, algo profundo dentro de ti dice: “es por aquí”, es cuando hay que dar el paso. Tal vez produzca incertidumbre, quizá incluso un poco de miedo. Pero el camino verdadero no siempre es el más cómodo; suele ser el que se siente profundamente auténtico. No gastes tu energía golpeando puertas cerradas. Confía en el paso que la vida te muestra hoy."
+      ],
+      "contemplar": [
+        "¿Qué puerta estoy intentando abrir por la fuerza?",
+        "¿Qué oportunidad ya está apareciendo frente a mí y aún no he querido reconocer?",
+        "¿Qué pasaría si dejara de querer controlar el destino y confiara en el siguiente paso?"
+      ],
+      "susurro": "La vida no te pide certezas; te pide presencia. No busques el camino. Camínalo."
+    },
+    {
+      "slug": "populus",
+      "nombre": "Populus",
+      "figura": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "subtitulo": "El Cubo",
+      "cita": "La verdadera solidez no consiste en resistirlo todo, sino en recordar que puedes elegir cómo responder.",
+      "texto": [
+        "Has llegado a **Populus**, la figura de la solidez, la estabilidad y la fuerza interior. Si esta figura te ha llamado, quizá la vida te está preguntando qué tan firme es el suelo sobre el que estás construyendo.",
+        "Imagina un cubo perfectamente apoyado sobre la tierra. No es frágil. No se derrumba con facilidad. El viento puede soplar, las circunstancias pueden cambiar, incluso moverte, pero no tienen por qué derribarte. Esa es la primera enseñanza de Populus: construye un interior tan sólido que las circunstancias no puedan vencerlo.",
+        "Pero esta figura guarda también otra enseñanza: un cubo no puede moverse por sí mismo, necesita que algo externo lo empuje. A veces vivimos creyendo que nuestra vida funciona igual: “las circunstancias no me dejan”, “los demás deciden por mí”, “no tengo otra opción”. Poco a poco olvidamos que siempre existe un espacio, por pequeño que sea, donde podemos elegir nuestra respuesta. Populus te invita a recuperar ese espacio. No todo depende de ti, pero siempre hay algo que sí. No eres responsable del viento, pero sí de cómo echas tus raíces. No confundas estabilidad con rigidez. La estabilidad sostiene la vida, la rigidez no permite que la vida te transforme. Construye una base firme, pero no una prisión."
+      ],
+      "contemplar": [
+        "¿Estoy viviendo desde mi poder personal o desde las circunstancias?",
+        "¿En qué parte de mi vida he dejado de ejercer mi capacidad de elegir?",
+        "¿Mi solidez me sostiene… o me está impidiendo cambiar?"
+      ],
+      "susurro": "Las circunstancias pueden mover el mundo que te rodea. Sólo tú decides quién mueve el mundo que habita dentro de ti."
+    },
+    {
+      "slug": "fortuna-maior",
+      "nombre": "Fortuna Maior",
+      "figura": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "subtitulo": "La Copa de Oro",
+      "cita": "La verdadera abundancia comienza el día en que reconoces tu propio valor.",
+      "texto": [
+        "Has llegado a **Fortuna Maior**, la figura de la abundancia esencial, del merecimiento y de la luz que habita en todo ser. Si esta columna te ha llamado, el Oráculo quiere recordarte una verdad que quizá olvidaste hace mucho tiempo: Ya eres suficiente. Ya mereces. No porque hayas demostrado algo. No porque otros te reconozcan. No porque hayas acumulado logros o experiencias. Simplemente porque existes.",
+        "Imagina una copa de oro. No necesita llenarse para tener valor, no necesita demostrar que es oro porque ya lo es por naturaleza propia. Igual ocurre contigo. Viniste a este mundo con una dignidad que nadie puede darte ni quitarte. Ocupas un lugar único e irrepetible en el universo por el simple hecho de estar vivo.",
+        "Muchas personas viven creyendo que primero deben demostrar, luchar o sufrir para merecer el amor, la abundancia, el éxito o la felicidad. Fortuna Maior viene a recordarte una verdad mucho más profunda: no tienes que ganarte un lugar en el universo, ya lo tienes. No tienes que demostrar que eres suficiente, ya lo eres. No tienes que hacer méritos para recibir los regalos de la vida, ya los mereces. No porque hayas hecho algo extraordinario, sino porque esa es tu naturaleza.",
+        "Cuando recuerdas quién eres, desaparece la necesidad de competir, compararte o demostrar. Entonces tu luz deja de esconderse. No porque quieras destacar, sino porque ya no tienes miedo de ser quien eres. La luz auténtica no necesita convencer a nadie, simplemente ilumina. Y cuando lo hace, permite que otros recuerden también su propia luz."
+      ],
+      "contemplar": [
+        "¿En qué momentos olvido que ya soy suficiente?",
+        "¿Qué parte de mi luz sigo escondiendo?",
+        "¿Qué cambiaría si viviera desde el merecimiento en lugar del esfuerzo por demostrar?"
+      ],
+      "susurro": "No viniste a esconder tu luz. Cuando permites que brille con autenticidad, ayudas a otros a recordar la suya."
+    },
+    {
+      "slug": "fortuna-minor",
+      "nombre": "Fortuna Minor",
+      "figura": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "subtitulo": "La Botella",
+      "cita": "Las grandes fortunas se incrementan moneda a moneda.",
+      "texto": [
+        "Has llegado a **Fortuna Minor**, la figura que recuerda que las transformaciones más profundas rara vez ocurren de un solo golpe. Esta figura no es una invitación a pensar en pequeño, sino a descubrir que las grandes obras se construyen a partir de pequeños actos repetidos con paciencia, amor, presencia, constancia y gratitud.",
+        "Cuando Fortuna Minor te llama es porque quizá estás esperando que una situación cambie por completo, que una relación se resuelva de inmediato o que un proyecto dé todos sus frutos de una vez. Imagina una botella vacía. Cada pequeño avance, cada gesto de amor, cada aprendizaje, cada conversación sincera, cada oportunidad y cada paso que das es una moneda que cae dentro de esa botella. Una moneda parece insignificante. Dos tampoco cambian mucho la situación, pero con cada una y al paso del tiempo, la botella comienza a llenarse.",
+        "Muchas personas abandonan un proyecto porque sólo se enfocan en lo que aún falta. Fortuna Minor te invita a mirar lo que ya contiene tu botella. Quizá hoy no recibiste todo lo que esperabas, pero ¿qué sí recibiste? ¿Qué aprendiste? ¿Qué mejoró, aunque haya sido apenas un poco? ¿Qué pequeño regalo pasó desapercibido por estar esperando algo más grande? La gratitud convierte los pequeños avances en una riqueza que no deja de crecer.",
+        "No apuestes toda tu energía a un solo movimiento esperando que resuelva tu vida. Avanza con inteligencia. Celebra cada paso. Guarda cada moneda. Y permite que el tiempo haga su parte. Recuerda que las grandes fortunas casi siempre se construyen paso a paso."
+      ],
+      "contemplar": [
+        "¿Qué pequeño avance no estoy valorando?",
+        "¿Qué moneda podría guardar hoy en mi botella?",
+        "¿Estar esperando un gran cambio me hace dejar de apreciar los pequeños regalos que la vida ya me ofrece?"
+      ],
+      "susurro": "Quien aprende a agradecer cada moneda, un día descubre que sostiene una botella llena de ellas."
+    },
+    {
+      "slug": "caput-draconis",
+      "nombre": "Caput Draconis",
+      "figura": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "subtitulo": "La Cabeza del Dragón",
+      "cita": "Toda gran creación comienza siendo una posibilidad frágil.",
+      "texto": [
+        "Si **Caput Draconis**, la cabeza del dragón, te ha llamado, es porque una nueva posibilidad ha entrado en tu vida. Quizá sea una relación, un proyecto, una idea, un cambio interior, una decisión o una parte de ti que apenas comienza a despertar. Todavía no sabes en qué se convertirá y no necesitas saberlo.",
+        "Imagina que sostienes entre tus manos un huevo de dragón. Sabes que ahí existe vida, que algo extraordinario está creciendo dentro, pero todavía no conoces su forma, su fuerza ni el momento en el que romperá el cascarón. Lo único que puedes hacer por ahora es cuidarlo, nutrirlo, protegerlo y darle tiempo para que madure.",
+        "Muchas personas destruyen sus sueños porque exigen resultados antes de tiempo. Abren el cascarón para descubrir qué hay dentro y al hacerlo, interrumpen el proceso natural de la vida.",
+        "Caput Draconis te invita a hacer exactamente lo contrario. Confía en aquello que apenas comienza aunque todavía no puedas explicarlo, aunque otros no lo comprendan, aunque aún parezca pequeño o incierto. Toda creación necesita un tiempo de gestación. No apresures lo que apenas está naciendo. Aliméntalo con atención, protégelo con paciencia y permite que sea la propia vida quien decida cuándo el dragón está listo para desplegar sus alas."
+      ],
+      "contemplar": [
+        "¿Qué nueva posibilidad ha aparecido en mi vida?",
+        "¿Cómo puedo nutrirla sin exigirle resultados antes de tiempo?",
+        "¿Estoy cuidando este nuevo comienzo o lo estoy juzgando demasiado pronto?"
+      ],
+      "susurro": "No rompas el cascarón para conocer el futuro. Cuida el huevo y el dragón nacerá cuando llegue su momento."
+    },
+    {
+      "slug": "cauda-draconis",
+      "nombre": "Cauda Draconis",
+      "figura": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "subtitulo": "La Cola del Dragón",
+      "cita": "Hay finales que no destruyen la vida, la liberan.",
+      "texto": [
+        "Si **Cauda Draconis**, la cola del dragón, te ha llamado, quizá ha llegado el momento de terminar algo que ya cumplió su propósito. Esta figura habla de finales, desapego y transformación. Cuando un dragón mueve su cola, no cambia las cosas poco a poco: las arrasa de un solo movimiento.",
+        "Hay situaciones en la vida que no pueden resolverse a medias. A veces intentamos conservar un poco del pasado, dejar una puerta entreabierta o seguir alimentando una historia que ya terminó. Sin darnos cuenta, esa resistencia se convierte en desgaste, engaño o enfermedad.",
+        "Cauda Draconis te invita a contemplar con honestidad aquello que ya necesitas concluir; no para destruir por impulso, sino para hacer espacio para lo nuevo. El desapego no significa dejar de amar, sino dejar de aferrarse. No te engañes a ti mismo prolongando lo que ya terminó.",
+        "Cuando la vida te pide cerrar un ciclo, hacerlo a medias suele prolongar el sufrimiento. Hay momentos en los que el acto de mayor compasión, es dar un paso definitivo. Como quien saca una espina de un solo movimiento para permitir que la herida pueda comenzar a sanar. Confía en que todo aquello que sale de tu vida, deja libre un espacio para que algo más verdadero lo ocupe."
+      ],
+      "contemplar": [
+        "¿Qué ciclo necesito concluir por completo?",
+        "¿De qué me sigo aferrando por miedo a soltar?",
+        "¿Qué verdad estoy evitando reconocer?"
+      ],
+      "susurro": "Lo que hoy te atreves a soltar deja de ser una carga y se convierte en libertad."
+    },
+    {
+      "slug": "laetitia",
+      "nombre": "Laetitia",
+      "figura": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "subtitulo": "La Alegría",
+      "cita": "La verdadera alegría no necesita espectadores.",
+      "texto": [
+        "Has llegado a **Laetitia**, la figura de la alegría auténtica. Si te ha llamado, el Oráculo no te pide contemplar qué impresiona a los demás sino algo mucho más profundo: ¿qué hace sonreír realmente a tu alma? Vivimos rodeados de expectativas. Hay decisiones que parecen correctas, trabajos que reciben reconocimiento, relaciones que todos aprueban y metas que parecen exitosas. Pero existe una diferencia enorme entre aquello que luce bien por fuera y aquello que verdaderamente llena el corazón.",
+        "Existe una antigua historia sobre un bufón llamado Garrick, quien hacía reír a todos. Cuando un hombre profundamente triste pidió ayuda a los demás para recuperar la alegría, le recomendaron buscar a Garrick, convencidos de que él tendría la respuesta. Para sorpresa de todos, aquel hombre respondió: “No necesito buscarlo. Yo soy Garrick.”",
+        "A veces aprendemos a regalar alegría a los demás mientras olvidamos cuidar la nuestra. Laetitia te invita a mirar más allá de las apariencias. Pregúntate cómo te sientes cuando nadie te observa. Cuando estás solo. Cuando no necesitas demostrar nada. Cuando desaparecen los aplausos, los compromisos y las expectativas. Porque esa alegría silenciosa es la que nace de estar en armonía contigo mismo. Si la decisión que estás considerando alimenta esa alegría profunda, aunque implique esfuerzo, crecimiento o incluso incertidumbre, probablemente estás caminando en una dirección verdadera. Pero si sólo sostiene una imagen, una obligación o una máscara, quizá sea momento de escuchar con más atención a tu propio corazón. La alegría auténtica no hace ruido. Simplemente se siente. Y cuando aparece, no necesita ser explicada."
+      ],
+      "contemplar": [
+        "¿Qué actividad me hace sentir plenamente vivo, incluso cuando nadie me ve?",
+        "¿Estoy buscando aprobación o verdadera alegría?",
+        "¿Qué decisión alimenta mi paz interior más que mi imagen exterior?"
+      ],
+      "susurro": "La alegría más verdadera es aquella que permanece cuando desaparecen los espectadores."
+    },
+    {
+      "slug": "tristitia",
+      "nombre": "Tristitia",
+      "figura": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "subtitulo": "La Reina",
+      "cita": "Toda corona tiene un peso. La sabiduría consiste en recordar por qué decidiste llevarla.",
+      "texto": [
+        "Has llegado a **Tristitia**, la figura de la tristeza serena, de la responsabilidad y del deber. Si te ha llamado, quizá estás sosteniendo algo que amas profundamente: una familia, un proyecto, una empresa, una comunidad, una relación o una misión que has elegido hacer tuya.",
+        "Imagina a una reina. Ama su reino. Lo protege. Lo cuida. Lo honra. Pero precisamente porque lo ama, también carga con la responsabilidad de sostenerlo. Mientras otros descansan, ella permanece atenta. Mientras otros se marchan, ella permanece. No porque alguien la obligue, sino porque sabe que muchas cosas dependen de ella.",
+        "Con el tiempo, esa responsabilidad puede volverse pesada y sin darte cuenta, puedes olvidar si todavía actúas desde el amor… o únicamente desde la obligación. Tristitia no te invita a abandonar tu reino, sino a recordar por qué decidiste cuidarlo. Porque cuando el deber pierde el contacto con el amor, comienza a sentirse como una prisión.",
+        "A veces creemos que debemos sostenerlo todo, ser fuertes todo el tiempo, responder por todos y no fallar nunca. Pero incluso una reina necesita momentos para respirar. Tristitia te invita a preguntarte si el sacrificio que hoy haces sigue teniendo sentido o si ha llegado el momento de encontrar una forma más amorosa de sostener aquello que valoras. No renuncies a tu reino, pero tampoco te olvides de vivir mientras lo cuidas."
+      ],
+      "contemplar": [
+        "¿Qué reino estoy sosteniendo en este momento de mi vida?",
+        "¿Actúo todavía desde el amor o únicamente desde el deber?",
+        "¿Cómo podría cuidar aquello que amo sin perderme a mí mismo en el intento?"
+      ],
+      "susurro": "El reino florece cuando quien lo sostiene también aprende a cuidar de sí."
+    },
+    {
+      "slug": "carcer",
+      "nombre": "Cárcer",
+      "figura": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "subtitulo": "La Colmena",
+      "cita": "Aquello que cultivas en tu interior será lo que un día ofrecerás al mundo.",
+      "texto": [
+        "Has llegado a **Cárcer**, la figura del recogimiento, la introspección y el trabajo interior. Si te ha llamado, quizá la respuesta que buscas no se encuentra afuera, sino dentro de ti. Imagina una colmena. En su interior, la abeja reina realiza silenciosamente el trabajo que sostendrá a toda la comunidad. Lo que allí se produce será lo que después podrá compartirse. Si en tu interior cultivas paz, compartirás paz. Si cultivas amor, compartirás amor. Pero si alimentas resentimiento, miedo o amargura, también eso encontrará la forma de manifestarse. Cárcer te invita a regresar a tu propia colmena, a tu celda interior. No como un castigo, sino como un espacio sagrado donde puedes reconstruirte, conocerte y fortalecer tus raíces. A veces el mundo nos hace creer que aquello que necesitamos está en otra persona, en otro trabajo o en otro lugar. Sin embargo, esta figura recuerda que lo exterior suele reflejar lo que ya existe en nuestro interior.",
+        "Date tiempo para estar contigo mismo. Aprende a disfrutar tu propia compañía. Pregúntate qué necesita ser sanado, comprendido o alimentado dentro de ti antes de salir nuevamente al mundo. El aislamiento consciente no es soledad. Es preparación. Es el lugar donde la miel comienza a formarse."
+      ],
+      "contemplar": [
+        "¿Qué estoy buscando afuera que primero necesito cultivar dentro de mí?",
+        "¿Cómo es mi relación con mi propia compañía?",
+        "¿Qué miel deseo ofrecer al mundo?"
+      ],
+      "susurro": "Regresa a tu colmena. Lo que nazca en tu interior será el regalo que después compartirás con los demás."
+    },
+    {
+      "slug": "acquisitio",
+      "nombre": "Acquisitio",
+      "figura": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "subtitulo": "El Bolso de los Tesoros",
+      "cita": "Nadie puede quitarte aquello en lo que ya te has convertido.",
+      "texto": [
+        "Has llegado a **Acquisitio**, la figura de la adquisición, de la abundancia y de los tesoros verdaderos. El Oráculo te invita a dejar de mirar únicamente lo que te falta y reconocer todo aquello que ya es tuyo.",
+        "Imagina un antiguo bolso de cuero donde, a lo largo de los años, has ido guardando tus mayores tesoros. No son solo bienes materiales. En ese bolso viven tus aprendizajes, tu experiencia, las personas que han transformado tu vida, las habilidades que desarrollaste, la fortaleza que nació después de cada dificultad y el amor que has aprendido a dar y recibir. Todo aquello que ya conquistaste forma parte de ese tesoro.",
+        "Muchas veces seguimos caminando creyendo que aún no somos suficientes, sin darnos cuenta de que llevamos un bolso lleno de tesoros colgado al hombro desde hace mucho tiempo.",
+        "Acquisitio te invita a abrirlo. Observa con atención todo lo que contiene. Reconoce el camino recorrido. Agradece aquello que ya nadie puede arrebatarte. Hay tesoros que pueden perderse, pero existen otros que permanecen para siempre. Nadie puede quitarte la sabiduría adquirida. Nadie puede borrar las experiencias que te hicieron crecer. Nadie puede deshacer el trabajo interior que ya realizaste. Esos son los verdaderos bienes del alma. Cuando reconoces tu propio tesoro, dejas de vivir desde la carencia y comienzas a caminar desde la abundancia."
+      ],
+      "contemplar": [
+        "¿Qué tesoros ya forman parte de mí y pocas veces reconozco?",
+        "¿Qué experiencia difícil terminó convirtiéndose en una riqueza interior?",
+        "¿Estoy valorando lo que ya tengo o solamente aquello que aún me falta?"
+      ],
+      "susurro": "El mayor tesoro no es lo que posees; es aquello en lo que ya te has convertido."
+    },
+    {
+      "slug": "rubeus",
+      "nombre": "Rubeus",
+      "figura": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "subtitulo": "El Halcón",
+      "cita": "La pasión es una de las fuerzas más grandes de la vida. La conciencia le da dirección.",
+      "texto": [
+        "**Rubeus** representa la pasión, la intensidad y la fuerza vital. Si esta figura te ha llamado, es porque una energía poderosa se está moviendo dentro de ti. Puede ser el amor, el deseo, la creatividad, la determinación, la ambición o la fuerza necesaria para transformar una etapa de tu vida.",
+        "Imagina un halcón volando en el cielo. Desde lo alto observa con absoluta claridad aquello que busca. Cuando reconoce su objetivo, despliega toda su fuerza y vuela hacia él con una velocidad extraordinaria. Esa es la energía de Rubeus: intensa, decidida y llena de vida.",
+        "Pero el halcón conoce también un secreto. Si desciende demasiado rápido, puede estrellarse. Si aprieta a su presa con más fuerza de la necesaria, puede destruir aquello mismo que vino a conquistar. Lo mismo sucede con la pasión humana. Una relación puede convertirse en posesión. El entusiasmo puede transformarse en obsesión. La determinación puede convertirse en violencia. La intensidad puede terminar apagando aquello que más amamos.",
+        "Rubeus no te pide apagar tu fuego. Al contrario. Te invita a reconocer toda la fuerza que vive dentro de ti: a sentirla, a honrarla y a dirigirla con conciencia. Porque la verdadera fuerza no consiste en actuar con mayor intensidad, sino en saber exactamente cuánta fuerza necesita cada momento. No destruyas el objetivo por la fuerza con la que intentas alcanzarlo. Vuela hacia aquello que amas, pero cuando llegue el momento de sostenerlo, hazlo con la delicadeza suficiente para que pueda permanecer contigo."
+      ],
+      "contemplar": [
+        "¿Qué pasión está despertando dentro de mí en este momento?",
+        "¿Estoy dirigiendo mi fuerza o permitiendo que ella me dirija a mí?",
+        "¿Dónde necesito más delicadeza para no dañar aquello que amo?"
+      ],
+      "susurro": "El fuego que ilumina es el mismo que puede consumir. La sabiduría radica en aprender a sostener la llama."
+    },
+    {
+      "slug": "puella",
+      "nombre": "Puella",
+      "figura": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "subtitulo": "La Gacela",
+      "cita": "La belleza abre puertas. La verdad decide si vale la pena cruzarlas.",
+      "texto": [
+        "Has llegado a **Puella**, la figura de la belleza, la delicadeza, la gracia y el encanto. Si te ha llamado, quizá la vida te está invitando a mirar con más atención aquello que hoy te deslumbra.",
+        "Imagina una gacela atravesando el campo. No corre con violencia. No necesita imponerse. Su fuerza radica en la elegancia de cada movimiento. Avanza con suavidad, con presencia y con una belleza que nace de su propia naturaleza.",
+        "Esa es una de las enseñanzas de Puella: hay una fuerza inmensa en la delicadeza. Pero existe otra imagen que también vive en esta figura. Imagina a una princesa cuya belleza cautiva a todos. Muchos desean acercarse, así que proyectan sobre ella sus sueños, expectativas y deseos. Sin embargo, con el tiempo descubren que aquello de lo que estaban enamorados no era necesariamente la realidad, sino la imagen que ellos mismos habían construido.",
+        "Puella te recuerda que la belleza puede inspirar… pero también puede convertirse en un espejismo. Un proyecto puede parecer perfecto. Una relación puede parecer ideal. Una oportunidad puede parecer irresistible. Sin embargo, cuando la contemplamos con mayor profundidad, descubrimos una realidad distinta.",
+        "Esta figura no te invita a desconfiar de la belleza. Te invita a no enfocarte únicamente en ella. Mira más allá de la primera impresión. Permite que la elegancia vaya acompañada de autenticidad. También te invita a despertar tu energía femenina, independientemente de si eres hombre o mujer; a esa capacidad de recibir, escuchar, intuir, cuidar, reflejar como un espejo y de actuar con sensibilidad y gracia.",
+        "La delicadeza no es debilidad. Es una forma de inteligencia. Hay situaciones que no necesitan más fuerza, sino más sensibilidad, más escucha y elegancia. Aprende, como la gacela, a avanzar con ligereza, sin dejar de poner atención al camino que recorres."
+      ],
+      "contemplar": [
+        "¿Estoy viendo la realidad o la imagen que deseo ver?",
+        "¿Qué situación necesita más delicadeza y menos fuerza?",
+        "¿Qué parte de mi esencia desea expresarse con mayor elegancia, autenticidad y sensibilidad?"
+      ],
+      "susurro": "La belleza atrae la mirada. La verdad es la que permanece."
+    },
+    {
+      "slug": "conjunctio",
+      "nombre": "Conjunctio",
+      "figura": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "subtitulo": "El Matrimonio",
+      "cita": "La mejor decisión nace cuando la experiencia del pasado se encuentra con la posibilidad del futuro.",
+      "texto": [
+        "**Conjunctio** representa la unión consciente, el discernimiento y las decisiones importantes. Si esta figura te ha llamado, el Oráculo te invita a no responder de inmediato y hacer una pausa. Respira. Observa. No todas las decisiones deben tomarse con impulso. Hay momentos en los que la mayor sabiduría consiste en detenerse antes de avanzar.",
+        "Conjunctio simboliza el punto donde el pasado y el futuro se encuentran en el presente. Imagina que estás en un cruce de caminos. Frente a ti aparecen distintas posibilidades. Antes de elegir cualquiera de ellas, vuelves la mirada hacia atrás. No para vivir en el pasado, sino para recordar. ¿Qué decisiones te hicieron crecer? ¿Qué caminos te alejaron de ti mismo? ¿Qué personas enriquecieron tu vida? ¿Qué errores no necesitas repetir? Ahora vuelve la mirada hacia adelante. Las posibilidades siguen ahí, pero ya no las observas con ingenuidad. Las contemplas con la experiencia que has adquirido. Ese es el verdadero matrimonio de Conjunctio: la unión entre lo aprendido y lo que está por venir.",
+        "Hay momentos para seguir el corazón y momentos para sentarse con una hoja de papel y pensar con claridad. Conjunctio pertenece a esos momentos. Haz una lista. Observa los beneficios. Reconoce los riesgos. Escucha a los hechos tanto como a tus emociones. No porque la intuición no tenga valor, sino porque algunas decisiones necesitan también de una mente clara. Cuando la mente y la experiencia caminan juntas, las decisiones suelen ser más sabias. No tengas prisa. Hay elecciones que merecen ser meditadas."
+      ],
+      "contemplar": [
+        "¿Qué me ha enseñado realmente mi experiencia hasta hoy?",
+        "¿Qué patrón no deseo repetir?",
+        "¿Qué decisión sería coherente con la persona en la que me he convertido?"
+      ],
+      "susurro": "Antes de elegir el camino, honra las huellas que te trajeron hasta aquí."
+    },
+    {
+      "slug": "amissio",
+      "nombre": "Amissio",
+      "figura": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "subtitulo": "El Bolso Abierto",
+      "cita": "Solo puede dar quien descubre que nunca ha dejado de tener.",
+      "texto": [
+        "Has llegado a **Amissio**, la figura del desprendimiento, la generosidad y la confianza en la abundancia. Si te ha llamado, el Oráculo te invita a mirar aquello que hoy parece una pérdida desde una perspectiva completamente distinta. Imagina un bolso abierto. Al principio parece que todo lo que contiene está cayendo. Parece que se pierde, que desaparece, que deja de pertenecerte. Pero observa con más atención. Tal vez ese bolso no está roto. Tal vez está abierto porque llegó el momento de compartir lo que lleva dentro.",
+        "Amissio te recuerda que existe una gran diferencia entre perder y entregar. Cuando creemos que algo nos está siendo arrebatado, aparece el miedo. Pero cuando comprendemos que estamos regalando desde la abundancia, aparece la generosidad. A veces compartimos nuestro tiempo, nuestro conocimiento, nuestros recursos, nuestra experiencia, nuestro amor o incluso responsabilidades que ya corresponde a otros asumir. Aunque al principio parezca que estamos perdiendo algo, en realidad estamos permitiendo que la vida continúe su curso.",
+        "La verdadera generosidad no nace del sacrificio sino de la confianza. Sólo quien sabe que la fuente permanece abierta puede compartir sin miedo. No todo lo que sale de tu vida es una pérdida. Algunas cosas simplemente están encontrando un nuevo lugar donde florecer."
+      ],
+      "contemplar": [
+        "¿A qué sigo llamando pérdida cuando quizá sea un acto de generosidad?",
+        "¿Qué necesito dejar ir para que continúe su camino?",
+        "¿Estoy dando desde la abundancia o desde el sacrificio?"
+      ],
+      "susurro": "La mano que permanece siempre cerrada nunca pierde nada… pero tampoco puede regalar ni recibir."
+    },
+    {
+      "slug": "puer",
+      "nombre": "Puer",
+      "figura": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "subtitulo": "El Aventurero",
+      "cita": "Hay momentos en los que crecer significa volver a atreverse.",
+      "texto": [
+        "**Puer** representa la juventud, el coraje y el espíritu de aventura. Si esta figura te ha llamado, quizá la vida quiere recordarte una parte de ti que hace tiempo quedó dormida. Imagina a un joven que sale al mundo por primera vez. Todavía no conoce todos los peligros, ni sabe exactamente a dónde llegará, pero posee algo extraordinario: la valentía de comenzar. Esa es la energía de Puer: una que se atreve, que explora. La que cuestiona. La que no acepta que las cosas deban hacerse únicamente porque “siempre se han hecho así”. Gracias a esa fuerza nacen los descubrimientos, las grandes aventuras, los cambios de rumbo y los nuevos comienzos.",
+        "Pero toda gran fuerza necesita conciencia. Un joven que conduce su bicicleta demasiado rápido corre el riesgo de caerse antes de llegar a su destino. El entusiasmo sin observación puede convertirse en imprudencia. La rebeldía sin propósito puede terminar luchando únicamente por llevar la contraria.",
+        "Puer te invita a recuperar el fuego de quien todavía cree que el mundo puede descubrirse en vez de actuar impulsivamente. Quizá llevas tanto tiempo siendo responsable, haciendo lo correcto, cumpliendo expectativas, que has olvidado la alegría de intentar algo nuevo simplemente porque tu corazón quiere explorarlo.",
+        "La vida también necesita aventura, curiosidad, juego. Necesita el valor de abandonar, por un momento, los caminos conocidos. La juventud no es una edad. Es la capacidad de seguir aventurándose. Atrévete a descubrir algo nuevo. No porque huyas de tu vida, sino porque todavía hay una parte de ti que desea seguir creciendo."
+      ],
+      "contemplar": [
+        "¿Qué aventura llevo demasiado tiempo posponiendo?",
+        "¿Qué condicionamiento estoy listo para cuestionar?",
+        "¿Cómo puedo recuperar mi entusiasmo sin perder la conciencia?"
+      ],
+      "susurro": "No permitas que la prudencia apague la curiosidad con la que naciste."
+    },
+    {
+      "slug": "albus",
+      "nombre": "Albus",
+      "figura": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "subtitulo": "La Paloma Blanca",
+      "cita": "La paz es una forma de sabiduría.",
+      "texto": [
+        "Has llegado a **Albus**, la figura de la pureza, la paz y la sabiduría. Si te ha llamado, el Oráculo no viene a prometer riquezas materiales ni grandes triunfos que provengan de lo exterior. Viene a recordarte algo mucho más profundo: que la mayor riqueza es la paz del alma.",
+        "Imagina una paloma blanca descendiendo suavemente del cielo. No llega con prisa. No lucha. No necesita imponerse. Simplemente trae consigo una presencia que transforma todo aquello que toca. Así actúa también la verdadera sabiduría. No grita. No convence. No obliga. Simplemente ilumina.",
+        "Albus te invita a recordar que eres mucho más que tu historia, mucho más que tus logros y mucho más que tus preocupaciones. Eres un ser espiritual viviendo una experiencia en la Tierra.",
+        "Y cuando recuerdas esa verdad, muchas preguntas comienzan a responderse por sí mismas. Si buscas contemplar una relación, pregúntate: ¿Esta relación me acerca a la paz? Si preguntas por un trabajo: ¿Este camino alimenta mi espíritu o solamente mis necesidades materiales? Si preguntas por una decisión importante: ¿Cuál de las opciones me permite vivir con mayor serenidad y coherencia? No porque la materia no sea importante, sino porque cuando el alma encuentra paz, todo lo demás comienza a ordenarse con mayor claridad.",
+        "La verdadera sabiduría no consiste en saber más, sino en vivir de una manera que genere paz. La paloma no necesita demostrar que vuela, simplemente abre las alas y el cielo la sostiene."
+      ],
+      "contemplar": [
+        "¿Qué decisión me acerca más a la paz?",
+        "¿Estoy alimentando solamente mi vida exterior o también mi espíritu?",
+        "¿Qué significa realmente la sabiduría para mí?"
+      ],
+      "susurro": "La paz no es la recompensa del camino. Muchas veces es el camino mismo."
+    }
+  ]
+}
